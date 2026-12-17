@@ -1,0 +1,22 @@
+{
+  "schema_version": "1.0.0",
+  "sources": [
+    {
+      "id": "muni-ig",
+      "name": "Municipalidad de San Patricio del Chañar",
+      "platform": "Instagram",
+      "url": "https://www.instagram.com/munisanpatriciodelchanar/",
+      "scope": "agenda pública, eventos, servicios e iniciativas",
+      "status": "perfil referido en comunicación oficial; verificar acceso"
+    },
+    {
+      "id": "social-inbox",
+      "name": "Publicaciones públicas aportadas para análisis",
+      "platform": "Facebook / Instagram / otras",
+      "url": null,
+      "scope": "avisos, ofertas, necesidades, eventos y movimientos comerciales",
+      "status": "pendiente de carga mediante formulario"
+    }
+  ],
+  "note": "Priorizar páginas de comercios, instituciones, clubes, eventos y emprendimientos; no registrar grupos privados ni perfiles personales."
+}

@@ -21,7 +21,7 @@ async function loadData(){
   const projects=list(data.proyectos,"projects");
   const agenda=list(data.agenda,"items");
   const sources=list(data.fuentes,"sources");
-  set("op-count",opportunities.length);set("decision-count",decisions.length);
+  set("op-count",opportunities.length);set("decision-count",decisions.length);\n  const activePriorities=opportunities.filter(x=>["P1","P2"].includes(String(x.priority||"").toUpperCase())&&!["ganada","perdida","descartada","vencida"].includes(String(x.status||"").toLowerCase())).length;\n  set("priority-count",Math.min(activePriorities,5)+" / 5");
   set("prospect-count",prospects.length);set("project-count",projects.length);
   set("agenda-count",agenda.filter(x=>x.status!=="completed"&&x.status!=="closed").length);
   set("source-count",sources.length);

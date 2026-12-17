@@ -241,6 +241,46 @@
       "frequency": "por edición",
       "trust": "fuente del organizador",
       "note": "Fuente primaria para fechas, participantes y programación de cada edición."
+    },
+    {
+      "id": "cultura-nqn-agenda",
+      "name": "CulturaNQN+ - Agenda de eventos",
+      "category": "agenda cultural regional y eventos",
+      "url": "https://www.culturanqn.com.ar/buscar",
+      "territory": "Neuquén y Alto Valle",
+      "frequency": "agenda dinámica; verificar fecha con organizador",
+      "trust": "plataforma regional independiente",
+      "note": "Sirve para descubrir eventos; validar siempre con organizador o fuente primaria."
+    },
+    {
+      "id": "yvera-mapa-bodegas",
+      "name": "Yvera - Mapa de Bodegas de Neuquén",
+      "category": "directorio turístico y contactos institucionales",
+      "url": "https://mapadesabores.yvera.tur.ar/neuquen/bodegas/711",
+      "territory": "Neuquén provincial",
+      "frequency": "directorio; revisar vigencia",
+      "trust": "plataforma pública de información turística",
+      "note": "Ficha de Bodega Malma incluye correo de eventos y teléfonos de visitas."
+    },
+    {
+      "id": "encine-registro-audiovisual",
+      "name": "ENCINE - Registro de Trabajadores Audiovisuales",
+      "category": "registro profesional y red audiovisual",
+      "url": "https://encine.neuquen.gov.ar/registro-audiovisual/",
+      "territory": "Neuquén provincial",
+      "frequency": "registro en línea",
+      "trust": "fuente oficial provincial",
+      "note": "Requiere residencia en Neuquén y experiencia en la cadena audiovisual o de videojuegos."
+    },
+    {
+      "id": "bodega-malma-eventos",
+      "name": "Bodega Malma - sitio oficial",
+      "category": "prospecto local, enoturismo y eventos",
+      "url": "https://www.bodegamalma.com/es/",
+      "territory": "San Patricio del Chañar",
+      "frequency": "según agenda y temporada",
+      "trust": "fuente primaria de la organización",
+      "note": "Información institucional de bodega, turismo, visitas y restaurante. La necesidad de contratación audiovisual se debe consultar."
     }
   ]
 }

@@ -321,6 +321,126 @@
       "frequency": "según publicación",
       "trust": "Universidad Nacional del Comahue / sitio institucional",
       "note": "Fuente primaria para patrimonio del Dique Ingeniero Ballester y la historia del sistema de riego. Confirmar horarios antes de visitas."
+    },
+    {
+      "id": "chanar-digital",
+      "name": "Chañar Digital",
+      "category": "medio local y agenda comunitaria",
+      "url": "https://www.chanardigital.com.ar/",
+      "territory": "San Patricio del Chañar y región",
+      "frequency": "diaria / según publicación",
+      "trust": "medio local",
+      "note": "Noticias, deportes, espectáculos, economía y agenda. Filtrar policiales y política partidaria."
+    },
+    {
+      "id": "diario-rio-negro",
+      "name": "Diario Río Negro",
+      "category": "medio regional",
+      "url": "https://www.rionegro.com.ar/",
+      "territory": "Alto Valle, Río Negro y Neuquén",
+      "frequency": "diaria",
+      "trust": "medio regional establecido",
+      "note": "Buscar actividad económica, cultura, eventos, turismo y contrataciones."
+    },
+    {
+      "id": "neuquen-al-instante",
+      "name": "Neuquén al Instante",
+      "category": "medio regional",
+      "url": "https://www.neuquenalinstante.com.ar/",
+      "territory": "Neuquén y Alto Valle",
+      "frequency": "diaria / según publicación",
+      "trust": "medio regional",
+      "note": "Detectar eventos, bodegas, turismo, actividad comercial y cultura."
+    },
+    {
+      "id": "noticias-nqn",
+      "name": "NoticiasNQN",
+      "category": "medio regional",
+      "url": "https://www.noticiasnqn.com.ar/",
+      "territory": "Neuquén provincial",
+      "frequency": "según publicación",
+      "trust": "medio regional",
+      "note": "Filtrar agenda, deportes, cultura, turismo y economía."
+    },
+    {
+      "id": "bardo-noticias",
+      "name": "BARDO Noticias",
+      "category": "medio regional",
+      "url": "https://bardonoticias.com/",
+      "territory": "Neuquén y Alto Valle",
+      "frequency": "según publicación",
+      "trust": "medio regional",
+      "note": "Descubrimiento de eventos y actividad local; corroborar con organizador."
+    },
+    {
+      "id": "mejor-informado",
+      "name": "Mejor Informado",
+      "category": "medio regional",
+      "url": "https://www.mejorinformado.com/",
+      "territory": "Neuquén provincial",
+      "frequency": "diaria",
+      "trust": "medio regional",
+      "note": "Noticias económicas, culturales, institucionales y de eventos; filtrar policiales/política."
+    },
+    {
+      "id": "lm-neuquen",
+      "name": "LM Neuquén",
+      "category": "medio regional",
+      "url": "https://www.lmneuquen.com/",
+      "territory": "Neuquén provincial",
+      "frequency": "diaria",
+      "trust": "medio regional",
+      "note": "Agenda, economía, turismo, cultura y eventos; verificar fuente primaria."
+    },
+    {
+      "id": "facebook-public-index",
+      "name": "Facebook páginas públicas indexadas",
+      "category": "red social / descubrimiento",
+      "url": "https://www.facebook.com/",
+      "territory": "Territorio por consultas específicas",
+      "frequency": "diaria vía indexación parcial",
+      "trust": "contenido público indexado; no API",
+      "note": "No incluye grupos privados ni contenido que requiera inicio de sesión."
+    },
+    {
+      "id": "instagram-public-index",
+      "name": "Instagram perfiles públicos indexados",
+      "category": "red social / descubrimiento",
+      "url": "https://www.instagram.com/",
+      "territory": "Territorio por consultas específicas",
+      "frequency": "diaria vía indexación parcial",
+      "trust": "contenido público indexado; no API",
+      "note": "No garantiza cobertura de publicaciones, historias o reels."
+    },
+    {
+      "id": "tiktok-public-index",
+      "name": "TikTok público indexado",
+      "category": "red social / descubrimiento",
+      "url": "https://www.tiktok.com/",
+      "territory": "Territorio por consultas específicas",
+      "frequency": "diaria vía indexación parcial",
+      "trust": "contenido público indexado; no API",
+      "note": "Solo resultados públicos indexados por buscadores."
+    },
+    {
+      "id": "youtube-public",
+      "name": "YouTube canales y videos públicos",
+      "category": "video / agenda audiovisual",
+      "url": "https://www.youtube.com/",
+      "territory": "Neuquén y Patagonia",
+      "frequency": "diaria vía indexación parcial",
+      "trust": "plataforma pública",
+      "note": "Buscar muestras, festivales, lanzamientos, productores y contenidos territoriales."
+    },
+    {
+      "id": "linkedin-public",
+      "name": "LinkedIn páginas y actividad pública",
+      "category": "red profesional / B2B",
+      "url": "https://www.linkedin.com/",
+      "territory": "Neuquén y Patagonia",
+      "frequency": "diaria vía indexación parcial",
+      "trust": "plataforma pública",
+      "note": "Detectar contrataciones, alianzas, aperturas, inversiones y necesidades empresariales."
     }
   ]
 }

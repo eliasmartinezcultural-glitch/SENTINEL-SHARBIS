@@ -64,12 +64,20 @@
   "public_web": {
     "method": "Google News RSS: noticias y páginas indexadas, no búsqueda exhaustiva de redes sociales.",
     "queries": [
-      "\"San Patricio del Chañar\" (emprendimiento OR feria OR evento OR turismo OR comercio OR producción)",
-      "\"San Patricio del Chañar\" (busca OR vendo OR alquiler OR servicio OR trabajo)",
-      "\"Añelo\" (emprendimiento OR comercio OR evento OR servicio OR turismo)",
-      "\"Centenario Neuquén\" (emprendimiento OR feria OR evento OR comercio)",
-      "\"Vista Alegre Neuquén\" (producción OR emprendimiento OR feria OR turismo)"
-    ]
+      "\"San Patricio del Chañar\" (evento OR festival OR feria OR aniversario OR agenda cultural OR cine OR audiovisual OR exposición)",
+      "\"San Patricio del Chañar\" (emprendimiento OR comercio OR apertura OR producción OR turismo OR bodega OR gastronomía)",
+      "\"San Patricio del Chañar\" (necesita OR busca OR convocatoria OR capacitación OR servicio OR proveedor)",
+      "\"Añelo\" (evento OR festival OR feria OR aniversario OR agenda cultural OR audiovisual OR capacitación)",
+      "\"Añelo\" (comercio OR emprendimiento OR inversión OR apertura OR producción OR turismo OR servicios)",
+      "\"Centenario Neuquén\" (agenda cultural OR evento OR feria OR festival OR cine OR audiovisual OR emprendimiento)",
+      "\"Centenario Neuquén\" (comercio OR apertura OR inversión OR capacitación OR producción OR turismo)",
+      "\"Vista Alegre Neuquén\" (evento OR feria OR producción OR emprendimiento OR turismo OR capacitación)",
+      "\"Neuquén capital\" (festival audiovisual OR cine OR convocatoria audiovisual OR evento cultural OR feria)",
+      "Neuquén convocatoria audiovisual cultura festivales encuentros independientes 2027",
+      "Neuquén licitación contratación servicios fotografía video filmación eventos 2027"
+    ],
+    "lookback_days": 120,
+    "editorial_note": "Priorizar agenda/eventos, necesidades comerciales, producción regional, cultura, historia, turismo, ciencia y tecnología. Excluir política partidaria y policiales según mandato de Ocarina."
   },
   "social_networks": {
     "policy": "No acceder a grupos privados, iniciar sesión, eludir controles ni extraer datos personales.",

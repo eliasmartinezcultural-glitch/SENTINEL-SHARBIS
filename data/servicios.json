@@ -1,0 +1,138 @@
+{
+  "schema_version": "1.0.0",
+  "services": [
+    {
+      "id": "cobertura-eventos",
+      "name": "Cobertura audiovisual de eventos",
+      "line": "registro",
+      "buyer_segments": [
+        "eventos",
+        "instituciones",
+        "sector_publico"
+      ],
+      "deliverables": [
+        "registro fotográfico",
+        "video resumen",
+        "clips verticales"
+      ],
+      "pricing_model": "por_jornada_o_paquete",
+      "recurrence": "por_fecha_o_temporada",
+      "status": "definir_costos_y_paquetes"
+    },
+    {
+      "id": "video-institucional",
+      "name": "Video institucional y empresarial",
+      "line": "comunicacion",
+      "buyer_segments": [
+        "empresas",
+        "instituciones",
+        "turismo"
+      ],
+      "deliverables": [
+        "reunión de preproducción",
+        "guion breve",
+        "jornada de rodaje",
+        "video principal",
+        "versiones acordadas"
+      ],
+      "pricing_model": "por_proyecto",
+      "recurrence": "actualizaciones_anuales",
+      "status": "definir_costos_y_paquetes"
+    },
+    {
+      "id": "contenido-mensual",
+      "name": "Paquete mensual de contenido",
+      "line": "comunicacion",
+      "buyer_segments": [
+        "empresas",
+        "turismo",
+        "rural",
+        "comercio"
+      ],
+      "deliverables": [
+        "jornada de producción",
+        "cantidad acordada de fotos",
+        "cantidad acordada de clips",
+        "calendario de entrega"
+      ],
+      "pricing_model": "abono_mensual",
+      "recurrence": "mensual",
+      "status": "definir_alcance_y_capacidad"
+    },
+    {
+      "id": "turismo-destino",
+      "name": "Contenido turístico y gastronómico",
+      "line": "turismo",
+      "buyer_segments": [
+        "turismo",
+        "sector_publico"
+      ],
+      "deliverables": [
+        "fotografía de experiencia",
+        "video promocional",
+        "entrevistas",
+        "clips para canales digitales"
+      ],
+      "pricing_model": "campaña_o_paquete",
+      "recurrence": "estacional",
+      "status": "definir_costos_y_paquetes"
+    },
+    {
+      "id": "documental-breve",
+      "name": "Minidocumental y memoria territorial",
+      "line": "documental",
+      "buyer_segments": [
+        "instituciones",
+        "rural",
+        "sector_publico"
+      ],
+      "deliverables": [
+        "investigación",
+        "entrevistas",
+        "rodaje",
+        "edición",
+        "pieza documental"
+      ],
+      "pricing_model": "proyecto_o_coproduccion",
+      "recurrence": "serie_o_temporada",
+      "status": "requiere_carpeta_y_presupuesto"
+    },
+    {
+      "id": "fotografia-producto",
+      "name": "Fotografía y video de productos",
+      "line": "produccion_comercial",
+      "buyer_segments": [
+        "empresas",
+        "turismo",
+        "rural",
+        "comercio"
+      ],
+      "deliverables": [
+        "sesión de producto",
+        "selección editada",
+        "clips breves opcionales"
+      ],
+      "pricing_model": "por_lote",
+      "recurrence": "por_lanzamiento_o_temporada",
+      "status": "definir_costos_y_paquetes"
+    },
+    {
+      "id": "registro-comunitario",
+      "name": "Registro de proyectos sociales y educativos",
+      "line": "comunidad",
+      "buyer_segments": [
+        "instituciones",
+        "sector_publico"
+      ],
+      "deliverables": [
+        "registro de actividades",
+        "testimonios consentidos",
+        "video de resultados"
+      ],
+      "pricing_model": "por_programa_o_convenio",
+      "recurrence": "por_ciclo",
+      "status": "definir_protocolos_y_paquetes"
+    }
+  ],
+  "pricing_policy": "No se publican precios de mercado inventados. Calcular cada presupuesto con horas, costos, traslados, equipo, edición, revisiones, licencias, impuestos, anticipo y margen mínimo."
+}

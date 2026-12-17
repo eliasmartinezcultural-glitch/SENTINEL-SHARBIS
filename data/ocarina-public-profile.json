@@ -1,0 +1,103 @@
+{
+  "schema_version": "1.0.0",
+  "last_researched": "2026-12-17",
+  "entity": "Ocarina Producciones",
+  "founder": "Elías Martínez",
+  "origin": {
+    "date": "2024-08",
+    "place": "San Patricio del Chañar, Neuquén, Argentina",
+    "basis": "Dato de identidad aportado por el titular; no se encontró una fuente pública independiente que confirme fecha de fundación."
+  },
+  "identity": {
+    "motto": "Historias, personas y territorio",
+    "description": "Productora audiovisual-documental regional, independiente y autogestiva.",
+    "focus": [
+      "cultura",
+      "historia",
+      "territorio",
+      "turismo",
+      "personas",
+      "naturaleza",
+      "vida comunitaria",
+      "producción rural",
+      "gastronomía",
+      "educación",
+      "deportes",
+      "comercio",
+      "ciencia y tecnología",
+      "oficios y patrimonio"
+    ],
+    "editorial_exclusions": [
+      "cobertura política partidaria",
+      "policiales y crónica de delitos"
+    ]
+  },
+  "official_or_owner_supplied_channels": [
+    {
+      "platform": "Instagram",
+      "name": "Ocarina Producciones",
+      "url": "https://www.instagram.com/ocarina_producciones.spch/",
+      "status": "URL aportada por el titular; pendiente de auditoría de publicaciones, biografía y métricas."
+    },
+    {
+      "platform": "Facebook",
+      "name": "Ocarina Producciones",
+      "url": "https://www.facebook.com/61572235945053",
+      "status": "ID de página aportado por el titular; pendiente de confirmar resolución y extraer publicaciones públicas."
+    },
+    {
+      "platform": "YouTube",
+      "name": "A Chañarense Suelto",
+      "url": "https://www.youtube.com/@EliasM-creator",
+      "status": "Canal aportado por el titular; no atribuir todas sus publicaciones a Ocarina sin revisar cada pieza."
+    }
+  ],
+  "public_discovery": [
+    {
+      "platform": "LinkedIn",
+      "name": "Elías Martínez",
+      "url": "https://ar.linkedin.com/in/elias-martinez-532a9a320",
+      "evidence": "Resultado público indexado muestra ubicación San Patricio del Chañar, afiliación declarada a Ocarina Producciones y servicio de edición de video.",
+      "status": "Coincidencia probable; titularidad y vigencia deben confirmarse."
+    }
+  ],
+  "verified_public_findings": [
+    {
+      "finding": "La búsqueda web devuelve un perfil profesional de Elías Martínez asociado a Ocarina Producciones y ubicado en San Patricio del Chañar.",
+      "source": "https://ar.linkedin.com/in/elias-martinez-532a9a320",
+      "checked": "2026-12-17",
+      "confidence": "media; resultado indexado, no validación directa del titular"
+    },
+    {
+      "finding": "No se localizó una web institucional independiente de Ocarina Producciones en las búsquedas públicas realizadas.",
+      "source": "Búsquedas web por nombre, localidad, lema y usuario social",
+      "checked": "2026-12-17",
+      "confidence": "limitada; ausencia en buscadores no prueba inexistencia"
+    }
+  ],
+  "known_workstreams_from_owner_context": [
+    "Multiverso Ocarina y sus desarrollos digitales locales",
+    "A Chañarense Suelto (canal de YouTube relacionado; atribución pieza por pieza pendiente)",
+    "productos documentales y territoriales locales",
+    "desarrollos digitales educativos, culturales y de servicios para San Patricio del Chañar"
+  ],
+  "public_portfolio_audit": {
+    "status": "pendiente",
+    "tasks": [
+      "revisar publicaciones y reels de Instagram",
+      "revisar página y álbumes públicos de Facebook",
+      "inventariar videos de YouTube y fechas",
+      "identificar piezas donde Ocarina figure como productora/crédito",
+      "extraer clientes, aliados, protagonistas y lugares con respaldo público",
+      "construir cronología de trabajos sin atribuir obras ajenas",
+      "registrar métricas visibles con fecha de captura"
+    ]
+  },
+  "do_not_infer": [
+    "No asumir que toda publicación de Elías es una obra de Ocarina.",
+    "No atribuir al sello Ocarina actividades del empleo en radio.",
+    "No confundir proyectos en desarrollo con productos publicados o contrataciones.",
+    "No inventar clientes, ventas, premios, audiencia, fechas ni estadísticas."
+  ],
+  "research_limits": "Esta ficha combina datos proporcionados por el titular y hallazgos públicos indexados. No se pudo auditar directamente el contenido completo de Instagram/Facebook ni extraer estadísticas privadas. Las redes sociales no se consideran verificadas exhaustivamente."
+}

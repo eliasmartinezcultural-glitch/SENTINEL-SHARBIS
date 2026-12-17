@@ -64,6 +64,53 @@
       "territory": "Argentina",
       "frequency": "según convocatoria",
       "trust": "fuente oficial"
+    },
+    {
+      "id": "encine",
+      "name": "Ente Cinematográfico del Neuquén (ENCINE)",
+      "category": "fomento audiovisual",
+      "url": "https://encine.neuquen.gob.ar/fomento/2026/",
+      "territory": "Neuquén",
+      "frequency": "por convocatoria",
+      "trust": "fuente oficial",
+      "note": "Comprobar nueva edición y plazos; la convocatoria 2026 ya tuvo cierre."
+    },
+    {
+      "id": "anide",
+      "name": "Agencia Neuquina de Innovación para el Desarrollo (ANIDE)",
+      "category": "innovación y financiamiento",
+      "url": "https://www.anide.gob.ar/convocatoria/",
+      "territory": "Neuquén",
+      "frequency": "según instrumento",
+      "trust": "fuente oficial",
+      "note": "Verificar vigencia, elegibilidad y condiciones financieras."
+    },
+    {
+      "id": "municipio-chanar",
+      "name": "Municipalidad de San Patricio del Chañar",
+      "category": "agenda, cultura, turismo e instituciones",
+      "url": "https://www.sanpatricio.gob.ar/",
+      "territory": "San Patricio del Chañar",
+      "frequency": "continua",
+      "trust": "fuente oficial"
+    },
+    {
+      "id": "turismo-chanar",
+      "name": "Explora Chañar - Qué hacer",
+      "category": "turismo y patrimonio",
+      "url": "https://sanpatricio.gob.ar/quehacer",
+      "territory": "San Patricio del Chañar",
+      "frequency": "según publicación",
+      "trust": "fuente municipal"
+    },
+    {
+      "id": "senasa-crpn",
+      "name": "Anuario Estadístico CRPN-SENASA 2025",
+      "category": "estadística agropecuaria",
+      "url": "https://cpiarn.org.ar/wp-content/uploads/2026/06/Anuario-Estadistico-2025-CRPN-SENASA.pdf",
+      "territory": "Neuquén y Alto Valle",
+      "frequency": "anual",
+      "trust": "publicación sectorial con datos SENASA"
     }
   ]
 }

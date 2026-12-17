@@ -74,7 +74,14 @@
       "\"Vista Alegre Neuquén\" (evento OR feria OR producción OR emprendimiento OR turismo OR capacitación)",
       "\"Neuquén capital\" (festival audiovisual OR cine OR convocatoria audiovisual OR evento cultural OR feria)",
       "Neuquén convocatoria audiovisual cultura festivales encuentros independientes 2027",
-      "Neuquén licitación contratación servicios fotografía video filmación eventos 2027"
+      "Neuquén licitación contratación servicios fotografía video filmación eventos 2027",
+      "site:sanpatricio.gob.ar (agenda OR eventos OR turismo OR cultura OR feria) \"San Patricio del Chañar\"",
+      "site:centenario.gov.ar (agenda cultural OR eventos OR feria OR cine OR teatro) Centenario Neuquén",
+      "site:munianelo.neuquen.gob.ar (cultura OR eventos OR turismo OR feria) Añelo",
+      "site:neuqueninforma.gob.ar (festival OR convocatoria audiovisual OR cultura OR turismo) Neuquén",
+      "site:encine.neuquen.gov.ar (fomento OR registro audiovisual OR convocatoria) Neuquén",
+      "site:culturanqn.com.ar (cine OR festival OR feria OR evento OR audiovisual) Neuquén",
+      "\"Bodega Malma\" (evento OR turismo OR visitas OR enoturismo) San Patricio del Chañar"
     ],
     "lookback_days": 120,
     "editorial_note": "Priorizar agenda/eventos, necesidades comerciales, producción regional, cultura, historia, turismo, ciencia y tecnología. Excluir política partidaria y policiales según mandato de Ocarina."

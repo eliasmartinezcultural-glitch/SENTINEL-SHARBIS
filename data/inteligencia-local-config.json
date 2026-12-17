@@ -2,7 +2,7 @@
   "schema_version": "1.0.0",
   "base_territory": "San Patricio del Chañar + radio operativo de 30 km",
   "expansion_territories": [
-    "Campo Grande, Neuquén",
+    "Campo Grande, Río Negro",
     "Barda del Medio, Río Negro",
     "Contralmirante Cordero, Río Negro",
     "áreas rurales y chacras comprendidas en el radio de 30 km"
@@ -102,8 +102,8 @@
     "radius_km": 30,
     "mode": "radio_operativo_geografico",
     "included_localities": [
-      "San Patricio del Chañar",
-      "Campo Grande, Neuquén",
+      "San Patricio del Chañar, Neuquén",
+      "Campo Grande, Río Negro",
       "Barda del Medio, Río Negro",
       "Contralmirante Cordero, Río Negro"
     ],

@@ -19,6 +19,19 @@ El módulo **Pulso local** amplía las fuentes más allá de estadísticas e inf
 
 El recolector diario genera informes y propone cambios mediante Pull Request. Los precios publicados no son ventas; los avisos no son compradores; los indicios no son oportunidades verificadas. No se extraen grupos privados ni datos personales.
 
+## Fuentes, filtros y conocimiento de Ocarina
+El radar ejecuta una búsqueda diaria a las 07:35 de Argentina y combina:
+- Fuentes oficiales municipales y provinciales.
+- Medios locales y regionales: Chañar Digital, Diario Río Negro, Neuquén al Instante, NoticiasNQN, BARDO Noticias, Mejor Informado y LM Neuquén.
+- Descubrimiento parcial de publicaciones públicas indexadas en Facebook, Instagram, TikTok, YouTube y LinkedIn.
+- Fuentes sectoriales de cultura, turismo, audiovisual, compras públicas y economía.
+
+La búsqueda social no equivale a una API ni a una lectura completa de redes. No accede a historias, grupos privados, cuentas cerradas ni publicaciones que requieren sesión. El contenido no indexado requiere URL pública aportada para revisión.
+
+La curaduría aplica filtros de territorio por círculos de 0–5, 5–10, 10–20 y 20–30 km desde San Patricio del Chañar; fecha y vigencia; fuente primaria; duplicados; tipo de oportunidad; intención comercial; encaje con servicios de Ocarina; riesgo; inversión y esfuerzo. Solo las señales con ubicación desconocida quedan fuera de la lista local. El contexto regional externo se etiqueta aparte.
+
+Investigación pública de la productora: `docs/investigacion-publica-ocarina.md` y `data/ocarina-public-profile.json`. La ficha distingue datos aportados por el titular de hallazgos públicos indexados. El inventario completo de Instagram, Facebook y YouTube sigue pendiente de auditoría directa; no se atribuyen automáticamente todas las publicaciones personales a Ocarina.
+
 ## Archivos
 - Panel: index.html y assets/
 - Registros: data/

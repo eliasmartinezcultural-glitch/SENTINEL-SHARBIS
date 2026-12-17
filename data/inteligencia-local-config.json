@@ -1,11 +1,11 @@
 {
   "schema_version": "1.0.0",
-  "base_territory": "San Patricio del Chañar, Neuquén, Argentina",
+  "base_territory": "San Patricio del Chañar + radio operativo de 30 km",
   "expansion_territories": [
-    "Añelo",
-    "Centenario",
-    "Vista Alegre",
-    "Neuquén"
+    "Campo Grande, Neuquén",
+    "Barda del Medio, Río Negro",
+    "Contralmirante Cordero, Río Negro",
+    "áreas rurales y chacras comprendidas en el radio de 30 km"
   ],
   "mercadolibre": {
     "site_id": "MLA",
@@ -64,32 +64,60 @@
   "public_web": {
     "method": "Google News RSS: noticias y páginas indexadas, no búsqueda exhaustiva de redes sociales.",
     "queries": [
-      "\"San Patricio del Chañar\" (evento OR festival OR feria OR aniversario OR agenda cultural OR cine OR audiovisual OR exposición)",
-      "\"San Patricio del Chañar\" (emprendimiento OR comercio OR apertura OR producción OR turismo OR bodega OR gastronomía)",
-      "\"San Patricio del Chañar\" (necesita OR busca OR convocatoria OR capacitación OR servicio OR proveedor)",
-      "\"Añelo\" (evento OR festival OR feria OR aniversario OR agenda cultural OR audiovisual OR capacitación)",
-      "\"Añelo\" (comercio OR emprendimiento OR inversión OR apertura OR producción OR turismo OR servicios)",
-      "\"Centenario Neuquén\" (agenda cultural OR evento OR feria OR festival OR cine OR audiovisual OR emprendimiento)",
-      "\"Centenario Neuquén\" (comercio OR apertura OR inversión OR capacitación OR producción OR turismo)",
-      "\"Vista Alegre Neuquén\" (evento OR feria OR producción OR emprendimiento OR turismo OR capacitación)",
-      "\"Neuquén capital\" (festival audiovisual OR cine OR convocatoria audiovisual OR evento cultural OR feria)",
-      "Neuquén convocatoria audiovisual cultura festivales encuentros independientes 2027",
-      "Neuquén licitación contratación servicios fotografía video filmación eventos 2027",
-      "site:sanpatricio.gob.ar (agenda OR eventos OR turismo OR cultura OR feria) \"San Patricio del Chañar\"",
-      "site:centenario.gov.ar (agenda cultural OR eventos OR feria OR cine OR teatro) Centenario Neuquén",
-      "site:munianelo.neuquen.gob.ar (cultura OR eventos OR turismo OR feria) Añelo",
-      "site:neuqueninforma.gob.ar (festival OR convocatoria audiovisual OR cultura OR turismo) Neuquén",
-      "site:encine.neuquen.gov.ar (fomento OR registro audiovisual OR convocatoria) Neuquén",
-      "site:culturanqn.com.ar (cine OR festival OR feria OR evento OR audiovisual) Neuquén",
-      "\"Bodega Malma\" (evento OR turismo OR visitas OR enoturismo) San Patricio del Chañar"
+      "\"San Patricio del Chañar\" (convocatoria OR inscripción OR abierto OR vigente OR fecha límite OR 2027)",
+      "\"San Patricio del Chañar\" (evento OR feria OR festival OR agenda OR turismo OR cultura OR audiovisual)",
+      "\"San Patricio del Chañar\" (comercio OR emprendimiento OR productor OR chacra OR bodega OR gastronomía OR servicio)",
+      "\"San Patricio del Chañar\" (busca OR necesita OR contratar OR proveedor OR servicio audiovisual OR fotografía OR filmación)",
+      "\"Campo Grande\" Neuquén (convocatoria OR evento OR feria OR cultura OR turismo OR productor OR emprendimiento)",
+      "\"Campo Grande\" Neuquén (busca OR necesita OR contratar OR servicio OR proveedor OR audiovisual)",
+      "\"Barda del Medio\" (convocatoria OR evento OR feria OR cultura OR turismo OR productor OR emprendimiento)",
+      "\"Barda del Medio\" (busca OR necesita OR contratar OR servicio OR proveedor OR audiovisual)",
+      "\"Contralmirante Cordero\" (convocatoria OR evento OR feria OR cultura OR turismo OR productor OR emprendimiento)",
+      "\"Contralmirante Cordero\" (busca OR necesita OR contratar OR servicio OR proveedor OR audiovisual)",
+      "\"Dique Ingeniero Ballester\" (evento OR turismo OR cultura OR historia OR patrimonio OR convocatoria)",
+      "\"San Patricio del Chañar\" (bodega OR viñedo OR chacra OR producción rural OR patrimonio OR historia OR naturaleza)",
+      "Neuquén convocatoria cultural independiente abierta enero 2027 bases fecha límite",
+      "Neuquén convocatoria audiovisual abierta diciembre 2026 enero 2027 fecha límite bases"
     ],
-    "lookback_days": 120,
-    "editorial_note": "Priorizar agenda/eventos, necesidades comerciales, producción regional, cultura, historia, turismo, ciencia y tecnología. Excluir política partidaria y policiales según mandato de Ocarina."
+    "lookback_days": 45,
+    "editorial_note": "Territorio prioritario: San Patricio del Chañar y radio geográfico operativo de 30 km, incluyendo Campo Grande, Barda del Medio y Contralmirante Cordero, sujeto a validación cartográfica. No extender automáticamente a Añelo, Centenario, Vista Alegre ni Neuquén capital. Priorizar cultura, turismo, historia, territorio, naturaleza, comercio, producción rural, agroindustria, gastronomía, educación, ciencia, tecnología, oficios y comunidad. Excluir política partidaria y policiales.",
+    "validity_policy": {
+      "reference_date": "Fecha de cada ejecución; referencia inicial 2026-12-17",
+      "active_programs": "Solo clasificar como vigente cuando una fuente oficial o del organizador confirme que la inscripción está abierta en la fecha de ejecución y publique fecha límite posterior o indique expresamente que permanece abierta.",
+      "expired": "Marcar vencida y excluir de oportunidades activas si la fecha límite pasó.",
+      "unknown": "Marcar pendiente_de_verificacion si no hay fecha límite, estado actual o bases accesibles.",
+      "events": "Un evento solo es futuro si la fecha del evento es posterior a la fecha de ejecución y la fuente del organizador confirma fecha, lugar y horario.",
+      "rss": "Las menciones RSS son indicios de investigación, nunca convocatorias activas, eventos confirmados ni demanda comercial por sí solas."
+    }
   },
   "social_networks": {
     "policy": "No acceder a grupos privados, iniciar sesión, eludir controles ni extraer datos personales.",
     "method": "Registrar URL de publicación pública mediante formulario y revisar contenido.",
     "meta_note": "Meta Content Library es una herramienta de investigación con acceso y restricciones; no es un recolector comercial de libre descarga."
   },
-  "refresh": "Diario y manual"
+  "refresh": "Diario y manual",
+  "territory": {
+    "reference_date": "2026-12-17",
+    "center": "San Patricio del Chañar, Neuquén, Argentina",
+    "radius_km": 30,
+    "mode": "radio_operativo_geografico",
+    "included_localities": [
+      "San Patricio del Chañar",
+      "Campo Grande, Neuquén",
+      "Barda del Medio, Río Negro",
+      "Contralmirante Cordero, Río Negro"
+    ],
+    "included_areas": [
+      "chacras y establecimientos rurales dentro del radio",
+      "parajes y sectores productivos geográficamente comprendidos"
+    ],
+    "excluded_from_local_radar": [
+      "Añelo",
+      "Centenario",
+      "Vista Alegre",
+      "Neuquén capital"
+    ],
+    "boundary_rule": "No incluir localidades externas al radio como mercado local. Si la ubicación exacta de una señal no se puede comprobar, clasificarla como territorio pendiente de verificación y no como oportunidad local confirmada.",
+    "distance_rule": "Validar distancia geográfica desde el centro con coordenadas verificadas; no usar distancia por ruta como sustituto del radio. Las localidades expresamente incluidas deben contrastarse con coordenadas antes de etiquetarlas como dentro del radio."
+  }
 }

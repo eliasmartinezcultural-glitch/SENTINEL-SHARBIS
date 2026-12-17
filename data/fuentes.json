@@ -147,30 +147,30 @@
       "name": "Municipalidad de Añelo",
       "category": "agenda, cultura, producción y contrataciones",
       "url": "https://munianelo.neuquen.gob.ar/",
-      "territory": "Añelo, Neuquén",
+      "territory": "Fuera del radio local de 30 km; solo contexto regional externo",
       "frequency": "continua",
       "trust": "fuente oficial",
-      "note": "Fuente incorporada al radar. Confirmar la fecha y el contenido en la publicación original antes de actuar."
+      "note": "Fuente incorporada al radar. Confirmar la fecha y el contenido en la publicación original antes de actuar. No incluir como oportunidad local salvo ampliación explícita del territorio."
     },
     {
       "id": "municipio-centenario",
       "name": "Municipalidad de Centenario",
       "category": "agenda cultural, ferias, actividades y servicios",
       "url": "https://www.centenario.gov.ar/",
-      "territory": "Centenario, Neuquén",
+      "territory": "Fuera del radio local de 30 km; solo contexto regional externo",
       "frequency": "continua",
       "trust": "fuente oficial",
-      "note": "Fuente incorporada al radar. Confirmar la fecha y el contenido en la publicación original antes de actuar."
+      "note": "Fuente incorporada al radar. Confirmar la fecha y el contenido en la publicación original antes de actuar. No incluir como oportunidad local salvo ampliación explícita del territorio."
     },
     {
       "id": "municipio-neuquen-capital",
       "name": "Municipalidad de Neuquén",
       "category": "agenda cultural, eventos, turismo y contrataciones",
       "url": "https://www.neuquencapital.gov.ar/",
-      "territory": "Neuquén capital",
+      "territory": "Fuera del radio local de 30 km; solo contexto regional externo",
       "frequency": "continua",
       "trust": "fuente oficial",
-      "note": "Fuente incorporada al radar. Confirmar la fecha y el contenido en la publicación original antes de actuar."
+      "note": "Fuente incorporada al radar. Confirmar la fecha y el contenido en la publicación original antes de actuar. No incluir como oportunidad local salvo ampliación explícita del territorio."
     },
     {
       "id": "cultura-neuquen",
@@ -207,10 +207,10 @@
       "name": "Agenda Cultural de Centenario - Municipalidad",
       "category": "eventos, cine, teatro, música, ferias y cultura",
       "url": "https://www.centenario.gov.ar/noticias/",
-      "territory": "Centenario y corredor regional",
+      "territory": "Fuera del radio local de 30 km; solo contexto regional externo",
       "frequency": "semanal / según publicación",
       "trust": "fuente municipal",
-      "note": "Fuente incorporada al radar. Confirmar la fecha y el contenido en la publicación original antes de actuar."
+      "note": "Fuente incorporada al radar. Confirmar la fecha y el contenido en la publicación original antes de actuar. No incluir como oportunidad local salvo ampliación explícita del territorio."
     },
     {
       "id": "turismo-neuquen",
@@ -291,6 +291,36 @@
       "frequency": "según calendario académico y actividades",
       "trust": "institución pública de formación audiovisual",
       "note": "Fuente para detectar egresos, actividades, muestras y potenciales colaboraciones; verificar contactos y disponibilidad en canales oficiales."
+    },
+    {
+      "id": "municipio-campo-grande",
+      "name": "Municipalidad de Campo Grande",
+      "category": "agenda, cultura, desarrollo social, producción y servicios",
+      "url": "https://www.campogrande.gob.ar/",
+      "territory": "Campo Grande, Río Negro; localidad de referencia dentro del radio operativo",
+      "frequency": "continua / según publicación",
+      "trust": "fuente oficial municipal",
+      "note": "El portal publica áreas municipales, novedades, cultura, producción y contactos. Verificar fecha y contenido de cada aviso."
+    },
+    {
+      "id": "municipio-cordero-barda",
+      "name": "Municipalidad de Contralmirante Cordero y Barda del Medio",
+      "category": "agenda, cultura, desarrollo humano, producción y servicios",
+      "url": "https://municipalidadcordero.gob.ar/",
+      "territory": "Contralmirante Cordero y Barda del Medio, Río Negro; localidades de referencia dentro del radio operativo",
+      "frequency": "según publicación",
+      "trust": "fuente oficial municipal",
+      "note": "El sitio informa que está en desarrollo y publica teléfonos institucionales; complementar con canales públicos municipales y verificar cada aviso."
+    },
+    {
+      "id": "museo-historico-riego",
+      "name": "Museo Histórico del Riego",
+      "category": "historia, patrimonio, turismo y educación",
+      "url": "https://mhr.fi.uncoma.edu.ar/",
+      "territory": "Barda del Medio, Río Negro",
+      "frequency": "según publicación",
+      "trust": "Universidad Nacional del Comahue / sitio institucional",
+      "note": "Fuente primaria para patrimonio del Dique Ingeniero Ballester y la historia del sistema de riego. Confirmar horarios antes de visitas."
     }
   ]
 }

@@ -1,0 +1,14 @@
+{
+  "schema_version": "1.0.0",
+  "last_reviewed": null,
+  "items": [],
+  "fields": [
+    "title",
+    "type",
+    "due_date",
+    "status",
+    "related_opportunity_id",
+    "decision_required",
+    "next_action"
+  ]
+}

@@ -15,6 +15,34 @@
       "next_action": "Obtener bases vigentes y confirmar requisitos de personería, antigüedad, territorio y quién puede postular. Evaluar una alianza con una organización cultural elegible o una contratación audiovisual como proveedor. No preparar ni comprometer una postulación hasta verificar condiciones.",
       "risk": "Ocarina no debe asumir elegibilidad. El anuncio menciona colectivos, gestores culturales y organizaciones sin fines de lucro; las bases completas actuales deben confirmarse.",
       "confidence": "media: anuncio oficial; requisitos completos pendientes"
+    },
+    {
+      "id": "malma-contenido-enoturistico",
+      "title": "Bodega Malma: calificar necesidad de contenido audiovisual y enoturismo",
+      "territory": "San Patricio del Chañar",
+      "status": "prospecto por calificar; sin demanda confirmada",
+      "priority": "P1",
+      "deadline": "2026-12-18",
+      "type": "desarrollo comercial audiovisual",
+      "source_url": "https://www.culturanqn.com.ar/eventos/cmxkgag260018md028kuvlztk",
+      "evidence": "Sunset Malma anunciado para el 19/12, 19:00-01:00. Bodega con visitas guiadas, gastronomía y oferta enoturística. Contacto público de eventos: eventos@bodegamalma.com (Yvera).",
+      "next_action": "Consultar necesidad, proveedor existente, permisos, alcance y presupuesto. Si no existe encargo ni permiso, no cubrir el evento por cuenta propia.",
+      "risk": "Evento próximo; ventana comercial muy corta. No confundir evento anunciado con contratación. No invertir ni ofrecer cobertura gratuita.",
+      "confidence": "alta para evento; baja para demanda comercial"
+    },
+    {
+      "id": "encine-registro-trabajadores",
+      "title": "Inscripción en Registro Audiovisual del ENCINE",
+      "territory": "Neuquén provincial",
+      "status": "oportunidad profesional abierta; elegibilidad por acreditar",
+      "priority": "P2",
+      "deadline": null,
+      "type": "red profesional y visibilidad sectorial",
+      "source_url": "https://encine.neuquen.gov.ar/registro-audiovisual/",
+      "evidence": "ENCINE informa que pueden registrarse personas radicadas en Neuquén que hayan ocupado un rol en la cadena audiovisual o de videojuegos. Solicita perfil, CV y experiencia demostrable.",
+      "next_action": "Reunir CV audiovisual, portfolio con enlaces públicos, fotografía y presentación de hasta 500 caracteres. Declarar solo roles efectivamente realizados y completar el registro si se cumple el requisito.",
+      "risk": "La inscripción no garantiza contratos, financiamiento ni selección. No declarar roles sin respaldo.",
+      "confidence": "alta para requisitos publicados; elegibilidad individual pendiente"
     }
   ]
 }

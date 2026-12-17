@@ -1,0 +1,17 @@
+{
+  "schema_version": "1.0.0",
+  "generated_at": null,
+  "territory": "San Patricio del Chañar, Neuquén, Argentina",
+  "marketplace": {
+    "status": "sin_ejecucion",
+    "queries": []
+  },
+  "public_web": {
+    "status": "sin_ejecucion",
+    "items": []
+  },
+  "social_networks": {
+    "status": "requiere_captura_de_URLs_publicas"
+  },
+  "interpretation": "Informe inicial vacío. Ejecutar el radar para obtener primeras muestras."
+}

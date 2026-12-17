@@ -56,13 +56,18 @@ def noticias():
 def main():
  report={"schema_version":"1.0.0","generated_at":NOW,"territory":CFG["base_territory"],"expansion_territories":CFG["expansion_territories"],"marketplace":mercado(),"public_web":noticias(),"social_networks":{"status":"requiere_captura_de_URLs_publicas","message":"No se automatiza el acceso a Facebook/Instagram; registrar enlaces públicos para revisión."},"interpretation":"Señales exploratorias; no equivalen a ventas, demanda confirmada, clientes ni presupuestos."}
  (ROOT/"data/mercado-observado.json").write_text(json.dumps(report,ensure_ascii=False,indent=2)+"\n",encoding="utf-8")
- summary=Path(os.environ.get("GITHUB_STEP_SUMMARY",ROOT/"market-summary.md"))
- with summary.open("a",encoding="utf-8") as f:
-  f.write("# Inteligencia local Ocarina\n\n")
-  f.write("- Consultas ML con datos: "+str(sum(x["status"]=="ok" for x in report["marketplace"]["queries"]))+"/"+str(len(report["marketplace"]["queries"]))+"\n")
-  f.write("- Señales web indexadas: "+str(len(report["public_web"]["items"]))+"\n")
-  f.write("- Redes sociales: requieren enlaces públicos y revisión.\n\n")
-  f.write("| Búsqueda | Avisos | Mediana publicada | Estado |\n|---|---:|---:|---|\n")
-  for q in report["marketplace"]["queries"]:f.write("| "+q["query"]+" | "+str(q["count"])+" | "+str(q.get("prices",{}).get("median","—"))+" | "+q["status"]+" |\n")
+ lines=[]
+ lines.append("# Inteligencia local Ocarina\n")
+ lines.append("- Consultas ML con datos: "+str(sum(x["status"]=="ok" for x in report["marketplace"]["queries"]))+"/"+str(len(report["marketplace"]["queries"])))
+ lines.append("- Señales web indexadas: "+str(len(report["public_web"]["items"])))
+ lines.append("- Redes sociales: requieren enlaces públicos y revisión.\n")
+ lines.append("| Búsqueda | Avisos | Mediana publicada | Estado |")
+ lines.append("|---|---:|---:|---|")
+ for q in report["marketplace"]["queries"]:lines.append("| "+q["query"]+" | "+str(q["count"])+" | "+str(q.get("prices",{}).get("median","—"))+" | "+q["status"]+" |")
+ summary_text="\n".join(lines)+"\n"
+ (ROOT/"market-summary.md").write_text(summary_text,encoding="utf-8")
+ step_summary=os.environ.get("GITHUB_STEP_SUMMARY")
+ if step_summary:
+  with Path(step_summary).open("a",encoding="utf-8") as f:f.write(summary_text)
  print("Informe local generado")
 if __name__=="__main__":main()

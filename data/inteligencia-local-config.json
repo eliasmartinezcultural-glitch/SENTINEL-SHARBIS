@@ -188,5 +188,135 @@
       }
     ],
     "centroid_note": "Distancias aproximadas en línea recta entre coordenadas de referencia, no distancias por ruta ni límites completos de ejidos municipales. Para señales puntuales se debe validar la ubicación del establecimiento/evento y no asumir que toda una jurisdicción queda dentro del círculo."
+  },
+  "curation": {
+    "max_front_page_items": 12,
+    "max_active_priorities": 5,
+    "sort_order": [
+      "vigencia_confirmada",
+      "proximidad_geografica",
+      "intencion_de_compra_oportunidad_comprobable",
+      "calidad_de_fuente",
+      "recencia",
+      "encaje_con_servicios_ocarina",
+      "margen_potencial_y_esfuerzo"
+    ],
+    "filters": {
+      "territory": {
+        "center": "San Patricio del Chañar",
+        "radius_km": 30,
+        "rings": [
+          {
+            "id": "centro",
+            "min_km": 0,
+            "max_km": 5
+          },
+          {
+            "id": "cercano",
+            "min_km": 5,
+            "max_km": 10
+          },
+          {
+            "id": "intermedio",
+            "min_km": 10,
+            "max_km": 20
+          },
+          {
+            "id": "exterior",
+            "min_km": 20,
+            "max_km": 30
+          }
+        ],
+        "unknown_location": "no_publicar_como_oportunidad_local",
+        "outside_radius": "solo_contexto_regional_separado"
+      },
+      "date": {
+        "events": "fecha futura y confirmación del organizador obligatorias",
+        "calls": "fecha límite futura y bases vigentes obligatorias",
+        "news": "ventana de 30 días; priorizar últimas 72 horas",
+        "stale": "archivar o marcar vencida"
+      },
+      "source": {
+        "tier_1": [
+          "organizador oficial",
+          "organismo público responsable",
+          "empresa o institución anunciante"
+        ],
+        "tier_2": [
+          "medios locales y regionales identificables"
+        ],
+        "tier_3": [
+          "agregadores y redes públicas indexadas"
+        ],
+        "rule": "Tier 2 y 3 descubren señales; no confirman por sí solos eventos, presupuestos ni convocatorias."
+      },
+      "commercial": {
+        "require": [
+          "empresa u organización identificable",
+          "necesidad audiovisual o de comunicación explícita o problema verificable",
+          "ubicación confirmada",
+          "contacto público válido"
+        ],
+        "budget": "no asumir presupuesto; preguntar o buscar contratación publicada"
+      },
+      "investment": {
+        "require": [
+          "demanda pagadora confirmada o necesidad operativa demostrada",
+          "tres precios comparables o cotizaciones equivalentes",
+          "costo total de propiedad",
+          "alternativa de alquiler o tercerización",
+          "plazo de recuperación y reserva operativa"
+        ],
+        "no_go": [
+          "sin trabajo pagador",
+          "precio no verificable",
+          "margen desconocido",
+          "capital operativo comprometido"
+        ]
+      },
+      "deduplication": [
+        "URL canónica",
+        "título normalizado",
+        "evento y fecha",
+        "organizador"
+      ],
+      "editorial": [
+        "excluir policiales",
+        "excluir propaganda y disputa partidaria",
+        "no confundir mención periodística con oportunidad",
+        "no confundir evento con contratación"
+      ],
+      "quality": {
+        "required_fields": [
+          "title",
+          "source_url",
+          "published_or_verified_date",
+          "territory_status",
+          "opportunity_type",
+          "next_action"
+        ],
+        "labels": [
+          "confirmada",
+          "por_verificar",
+          "hipotesis",
+          "vencida",
+          "descartada"
+        ],
+        "confidence": [
+          "alta",
+          "media",
+          "baja"
+        ]
+      }
+    },
+    "priority_score": {
+      "recency": 20,
+      "territory": 20,
+      "source_quality": 20,
+      "commercial_fit": 20,
+      "evidence_of_demand": 20,
+      "publish_threshold": 65,
+      "note": "Puntaje orientativo; no sustituye la verificación ni convierte hipótesis en oportunidad confirmada."
+    }
   }
 }

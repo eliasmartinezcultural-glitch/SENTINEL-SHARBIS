@@ -1,0 +1,41 @@
+{
+  "system_name": "OCARINA | Sistema Estratégico",
+  "version": "1.0.0",
+  "owner": "Elías Martínez",
+  "primary_organization": "Ocarina Producciones",
+  "strategic_center": "Ocarina Producciones",
+  "mission": "Construir independencia profesional y económica mediante clientes, ingresos recurrentes, alianzas y proyectos sostenibles.",
+  "territory": {
+    "base": "San Patricio del Chañar, Neuquén, Argentina",
+    "priority_regions": ["San Patricio del Chañar", "Añelo", "Centenario", "Vista Alegre", "Neuquén"],
+    "expansion_rule": "Ampliar territorio solo cuando exista oportunidad comercial o estratégica verificable."
+  },
+  "positioning": {
+    "motto": "Historias, personas y territorio",
+    "focus": ["cultura", "historia", "territorio", "turismo", "producción audiovisual", "comunicación"],
+    "principles": ["independencia", "calidad", "identidad regional", "pluralidad de voces", "sostenibilidad"]
+  },
+  "founder_authority": {
+    "final_decision_maker": "Elías Martínez",
+    "approval_required_for": ["gastos", "contratos", "envío de propuestas", "contacto externo en nombre de Ocarina", "publicaciones institucionales", "acuerdos", "compromisos legales"]
+  },
+  "excluded_from_strategy": [
+    "empleo del fundador en radio",
+    "objetivos laborales de radio",
+    "dependencia estratégica de la radio"
+  ],
+  "business_goals": [
+    "conseguir clientes",
+    "desarrollar ingresos recurrentes",
+    "construir alianzas",
+    "detectar financiamiento pertinente",
+    "desarrollar proyectos rentables",
+    "fortalecer portfolio y reputación"
+  ],
+  "operating_limits": {
+    "max_active_priorities": 5,
+    "no_fabricated_data": true,
+    "no_external_commitments_without_approval": true,
+    "evidence_required_for_actionable_opportunity": true
+  }
+}

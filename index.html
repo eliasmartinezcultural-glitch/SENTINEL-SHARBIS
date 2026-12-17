@@ -88,6 +88,19 @@
 <section id="inteligencia-local" class="section">
       <div class="section-heading"><div><p class="eyebrow">06 / INTELIGENCIA DE CALLE Y MERCADO</p><h2>Pulso local</h2></div><span class="section-note">Precios publicados · actividad pública · señales territoriales</span></div>
       <div class="notice"><span class="notice-icon">◎</span><div><strong>Observar lo que se ofrece, se busca y se mueve.</strong><p>Mercado Libre aporta referencias de precios publicados. La web indexada aporta señales de actividad. Facebook e Instagram se incorporan mediante enlaces públicos revisables; no se extraen grupos privados ni datos personales.</p></div></div>
+      <h3 class="subsection-title">Calculadora de compra vs. alquiler</h3>
+      <p class="footnote">Simulación local: los datos no se guardan ni se envían. Cargá costos reales y trabajos confirmados; no uses ventas hipotéticas como demanda.</p>
+      <div class="investment-calculator">
+        <label>Costo total de compra (ARS)<input id="calc-cost" type="number" min="0" step="1000" placeholder="Ej. 450000"></label>
+        <label>Capital disponible para invertir (ARS)<input id="calc-capital" type="number" min="0" step="1000" placeholder="Confirmar capital actual"></label>
+        <label>Gastos operativos mensuales (ARS)<input id="calc-expenses" type="number" min="0" step="1000" placeholder="Gastos mensuales reales"></label>
+        <label>Margen neto adicional por trabajo (ARS)<input id="calc-margin" type="number" min="0" step="1000" placeholder="Después de costos directos y horas"></label>
+        <label>Trabajos pagos confirmados por mes<input id="calc-jobs" type="number" min="0" step="1" placeholder="Solo compromisos reales"></label>
+        <label>Alquiler / tercerización por trabajo (ARS)<input id="calc-rent" type="number" min="0" step="1000" placeholder="Costo por uso"></label>
+        <button id="calc-run" type="button">Evaluar compra</button>
+      </div>
+      <div id="calc-result" class="notice calculator-result" aria-live="polite"><strong>Esperando datos.</strong><p>La herramienta calculará punto de equilibrio, recuperación estimada y reserva de caja.</p></div>
+      <p class="footnote">Regla conservadora: no recomendar compra sin trabajos confirmados, cotizaciones comparables y una reserva operativa equivalente a tres meses de gastos. La simulación no reemplaza el presupuesto ni considera reventa, mantenimiento, impuestos o costo financiero.</p>
       <h3 class="subsection-title">Referencias de precios publicados</h3>
       <div class="table-wrap"><table><thead><tr><th>BÚSQUEDA</th><th>AVISOS</th><th>MEDIANA PUBLICADA</th><th>MUESTRA</th></tr></thead><tbody id="market-prices"><tr><td colspan="4" class="empty">Esperando el primer barrido del mercado.</td></tr></tbody></table></div>
       <p class="footnote">Los precios son de publicación, no de transacción. Las búsquedas generales no representan automáticamente precios locales ni demanda efectiva.</p>

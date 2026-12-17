@@ -60,7 +60,7 @@ def noticias():
     excluded=("candidato","candidata","elecciones","elección","partido político","campaña electoral","concejal","bloque político","policía","policial","robo","delito","crimen","accidente","asesinato","homicidio","fiscalía","denuncia penal")
     event_terms=("evento","festival","feria","aniversario","encuentro","muestra","concierto","cine","audiovisual","exposición","jornada","fiesta")
     story_terms=("historia","memoria","productor","productora","emprendimiento","bodega","viñedo","chacra","oficio","artesano","artesana","turismo","patrimonio","comunidad","rural","innovación")
-    buyer_terms=("contratación","licitación","convocatoria","proveedor","servicio","busca","necesita","inscripción","financiamiento","apoyo")
+    buyer_terms=("licitación","contratación","contratar","proveedor","solicita presupuesto","compra de servicios","servicio audiovisual","servicio de fotografía","servicio de filmación","servicio de video","presupuesto")
     out={"source":"Google News RSS","observed_at":NOW.isoformat(),"status":"ok","lookback_days":days,"excluded_by_editorial_policy":0,"items":[],"limitations":["Solo páginas y noticias indexadas; no es acceso exhaustivo a redes sociales.","Verificar cada resultado antes de tratarlo como hecho.","Un evento publicado no confirma que Ocarina pueda venderle un servicio."]}
     for q in CFG["public_web"]["queries"]:
         url="https://news.google.com/rss/search?"+urllib.parse.urlencode({"q":q+" after:"+cutoff.strftime("%Y-%m-%d"),"hl":"es-419","gl":"AR","ceid":"AR:es-419"})

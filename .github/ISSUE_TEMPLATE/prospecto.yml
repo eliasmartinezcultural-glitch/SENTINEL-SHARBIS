@@ -1,0 +1,52 @@
+name: Registrar prospecto comercial
+description: Incorporar una organización potencialmente compradora o aliada.
+title: "[PROSPECTO] "
+labels: ["comercial", "por-investigar"]
+body:
+  - type: markdown
+    attributes:
+      value: "Usar exclusivamente información profesional y pública. No registrar teléfonos privados ni datos personales sensibles."
+  - type: input
+    id: organizacion
+    attributes:
+      label: Organización / empresa
+    validations:
+      required: true
+  - type: input
+    id: web
+    attributes:
+      label: Sitio web o fuente pública
+      placeholder: https://...
+    validations:
+      required: true
+  - type: input
+    id: territorio
+    attributes:
+      label: Territorio
+    validations:
+      required: true
+  - type: input
+    id: sector
+    attributes:
+      label: Sector
+    validations:
+      required: true
+  - type: textarea
+    id: necesidad
+    attributes:
+      label: Necesidad que Ocarina podría resolver
+      description: Hipótesis, no presentarla como hecho hasta verificarla.
+    validations:
+      required: true
+  - type: textarea
+    id: servicio
+    attributes:
+      label: Servicio o propuesta de valor posible
+    validations:
+      required: true
+  - type: textarea
+    id: accion
+    attributes:
+      label: Siguiente acción comercial
+    validations:
+      required: true

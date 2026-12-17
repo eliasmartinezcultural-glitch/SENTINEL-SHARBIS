@@ -1,7 +1,16 @@
 {
   "schema_version": "1.0.0",
   "last_reviewed": null,
-  "projects": [],
+  "projects": [
+    {
+      "name": "El Valle en pantalla: nueva generación de realizadores",
+      "beneficiary_or_client": "Ocarina / comunidad audiovisual regional",
+      "funding_or_revenue_model": "Producción editorial propia condicionada a alianza, patrocinio o presupuesto aprobado",
+      "status": "idea en evaluación; no aprobada ni financiada",
+      "next_decision": "Confirmar acceso a protagonistas, objetivo editorial, permisos, presupuesto y distribución antes de producir.",
+      "source_url": "https://www.neuqueninforma.gob.ar/noticias/2026/12/16/269020-egresaron-23-nuevos-realizadores-cinematograficos"
+    }
+  ],
   "fields": [
     "name",
     "objective",

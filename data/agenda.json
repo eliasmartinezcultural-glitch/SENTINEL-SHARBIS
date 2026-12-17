@@ -1,7 +1,24 @@
 {
   "schema_version": "1.0.0",
-  "last_reviewed": null,
+  "last_reviewed": "2026-12-17",
   "items": [
+    {
+      "title": "Sunset Malma - evento en Bodega Malma",
+      "type": "evento local / posible cobertura audiovisual",
+      "due_date": "2026-12-19",
+      "event_time": "19:00 a 01:00",
+      "location": "Bodega Malma, Ruta Provincial 7 y calle 15, San Patricio del Chañar",
+      "status": "evento confirmado por agenda cultural regional y prensa; contratación audiovisual no confirmada",
+      "related_opportunity_id": "malma-contenido-enoturistico",
+      "decision_required": "Consultar si existe necesidad concreta de cobertura, registro o contenido posterior; no viajar ni producir sin permiso y alcance acordado.",
+      "next_action": "Enviar consulta comercial breve a eventos@bodegamalma.com. Preguntar si cuentan con proveedor, si requieren cobertura y qué entregables/plazos necesitan. Si no hay respuesta o encargo, no asumir costos para ir a filmar.",
+      "source_url": "https://www.culturanqn.com.ar/eventos/cmxkgag260018md028kuvlztk",
+      "corroborating_sources": [
+        "https://www.rionegro.com.ar/contenido-de-marca/vuelve-sunset-malma-una-cita-para-disfrutar-del-atardecer-mas-lindo-de-la-patagonia-4822405/",
+        "https://www.neuquenalinstante.com.ar/noticias/2026/12/14/150592-malma-despide-el-ano-con-un-sunset-entre-los-vinedos-de-el-chanar"
+      ],
+      "evidence_level": "evento confirmado; demanda comercial no confirmada"
+    },
     {
       "title": "Ohlala Diseña - feria de diseño patagónico",
       "type": "evento / posible cobertura editorial y comercial",
@@ -11,16 +28,6 @@
       "decision_required": "Decidir si conviene una cobertura breve de portfolio o contactar al organizador para consultar necesidades y acreditación.",
       "next_action": "Revisar logística, permiso de filmación, proveedor audiovisual existente y posibilidad real de generar contactos comerciales. Evento: 19 y 20/12, 17 a 22, Centro de Convenciones Domuyo, Neuquén capital.",
       "source_url": "https://www.ohlaladesigneventos.com/post/ohlala-disena-diciembre-2026-neuquen"
-    },
-    {
-      "title": "Neuquén Emprende - edición navideña y Confluencia de Sabores",
-      "type": "evento / observación de economía creativa y emprendedora",
-      "due_date": "2026-12-19",
-      "status": "evento anunciado; necesidad audiovisual no confirmada",
-      "related_opportunity_id": null,
-      "decision_required": "Evaluar si tiene valor documental/comercial y si existe una contraparte que contrate producción.",
-      "next_action": "Confirmar agenda y permisos con organización municipal. Evento anunciado para 19 y 20/12 en Parque Jaime de Nevares, Neuquén capital.",
-      "source_url": "https://turismo.neuquen.gob.ar/"
     },
     {
       "title": "Parador Punto Joven - ciclo de artistas y emprendedores",

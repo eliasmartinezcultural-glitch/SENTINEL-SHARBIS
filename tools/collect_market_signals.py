@@ -114,7 +114,8 @@ def decision_engine(market,web):
     usable=[q for q in queries if q.get("status")=="ok" and str(q.get("purpose","")).startswith("benchmark") and q.get("prices",{}).get("sample_size",0)>=5]
     prices_available=bool(usable)
     commercial_signals=[x for x in web.get("items",[]) if "comercial" in x.get("categories",[]) and "ubicación no confirmada" not in x.get("territory_hint","") and is_recent(x,45)]
-    event_mentions=[x for x in web.get("items",[]) if "evento" in x.get("categories",[]) and is_recent(x,21)]\n    event_signals=[]
+    event_mentions=[x for x in web.get("items",[]) if "evento" in x.get("categories",[]) and is_recent(x,21)]
+    event_signals=[]
     story_signals=[x for x in web.get("items",[]) if "historia" in x.get("categories",[]) and "ubicación no confirmada" not in x.get("territory_hint","") and is_recent(x,60)]
     if not prices_available:
         investment={"verdict":"NO INVERTIR TODAVÍA","confidence":"baja","reason":"No hay una muestra de precios suficientemente sólida y verificable. Además, el radar todavía no acredita demanda pagadora ni recuperación de la inversión.","next_step":"No comprar equipo por impulso. Conseguir 2-3 pedidos o compromisos comerciales concretos, cotizar el alquiler/tercerización y calcular cuántos trabajos pagan el equipo."}

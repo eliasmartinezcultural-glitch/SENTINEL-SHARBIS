@@ -1,0 +1,228 @@
+{
+  "schema_version": "1.0.0",
+  "as_of": "2026-12-17",
+  "base": "San Patricio del Chañar, Neuquén, Argentina",
+  "territories": [
+    {
+      "name": "San Patricio del Chañar",
+      "role": "base_operativa",
+      "priority": "máxima",
+      "segments": [
+        "cultura",
+        "turismo",
+        "bodegas",
+        "fruticultura",
+        "gastronomía",
+        "comercio",
+        "instituciones",
+        "deportes",
+        "vida comunitaria",
+        "empresas"
+      ]
+    },
+    {
+      "name": "Añelo",
+      "role": "expansión_comercial",
+      "priority": "alta_si_hay_comprador",
+      "segments": [
+        "empresas",
+        "servicios",
+        "alojamiento",
+        "gastronomía",
+        "producción",
+        "eventos",
+        "comunidad"
+      ]
+    },
+    {
+      "name": "Centenario",
+      "role": "expansión_comercial_y_cultural",
+      "priority": "media",
+      "segments": [
+        "fruticultura",
+        "comercio",
+        "cultura",
+        "deportes",
+        "gastronomía",
+        "instituciones"
+      ]
+    },
+    {
+      "name": "Vista Alegre",
+      "role": "expansión_comercial_y_documental",
+      "priority": "media",
+      "segments": [
+        "producción_rural",
+        "fruticultura",
+        "turismo",
+        "comunidad",
+        "emprendimientos"
+      ]
+    },
+    {
+      "name": "Neuquén capital",
+      "role": "mercado_ampliado_y_alianzas",
+      "priority": "media_alta",
+      "segments": [
+        "organismos",
+        "productoras",
+        "empresas",
+        "cultura",
+        "turismo",
+        "educación",
+        "eventos",
+        "financiamiento"
+      ]
+    }
+  ],
+  "editorial_topics": [
+    "cultura",
+    "historia",
+    "turismo",
+    "naturaleza",
+    "patrimonio",
+    "personas",
+    "vida_social",
+    "educación",
+    "deportes",
+    "producción_rural",
+    "agroindustria",
+    "gastronomía",
+    "comercio",
+    "emprendimientos",
+    "ciencia",
+    "tecnología",
+    "oficios",
+    "trabajo",
+    "ambiente",
+    "eventos"
+  ],
+  "excluded_topics": [
+    "política_partidaria",
+    "policiales"
+  ],
+  "buyer_segments": [
+    {
+      "id": "turismo",
+      "name": "Turismo y gastronomía",
+      "buyer_types": [
+        "bodegas",
+        "alojamientos",
+        "restaurantes",
+        "prestadores turísticos",
+        "agencias",
+        "áreas de turismo"
+      ],
+      "needs": [
+        "video de experiencia",
+        "fotografía",
+        "contenido estacional",
+        "presentación de servicios"
+      ],
+      "recurrence": "estacional_o_mensual"
+    },
+    {
+      "id": "empresas",
+      "name": "Empresas y comercios",
+      "buyer_types": [
+        "empresas",
+        "comercios",
+        "cooperativas",
+        "proveedores",
+        "emprendimientos"
+      ],
+      "needs": [
+        "video institucional",
+        "registro de procesos",
+        "testimonios",
+        "contenido mensual"
+      ],
+      "recurrence": "mensual_o_por_proyecto"
+    },
+    {
+      "id": "eventos",
+      "name": "Eventos, clubes y asociaciones",
+      "buyer_types": [
+        "organizadores",
+        "clubes",
+        "asociaciones",
+        "federaciones"
+      ],
+      "needs": [
+        "cobertura",
+        "fotografía",
+        "resumen audiovisual",
+        "clips verticales"
+      ],
+      "recurrence": "por_fecha_o_temporada"
+    },
+    {
+      "id": "instituciones",
+      "name": "Instituciones educativas, culturales y sociales",
+      "buyer_types": [
+        "escuelas",
+        "centros culturales",
+        "fundaciones",
+        "organizaciones sociales",
+        "universidades"
+      ],
+      "needs": [
+        "registro de actividades",
+        "documentación de proyectos",
+        "memoria audiovisual",
+        "piezas educativas"
+      ],
+      "recurrence": "por_programa_o_convenio"
+    },
+    {
+      "id": "rural",
+      "name": "Producción rural y agroindustria",
+      "buyer_types": [
+        "productores",
+        "chacras",
+        "empacadoras",
+        "bodegas",
+        "elaboradores"
+      ],
+      "needs": [
+        "historias de producto",
+        "procesos",
+        "retratos de equipo",
+        "promoción comercial"
+      ],
+      "recurrence": "por_temporada_o_abono"
+    },
+    {
+      "id": "sector_publico",
+      "name": "Organismos públicos",
+      "buyer_types": [
+        "municipios",
+        "entes provinciales",
+        "organismos culturales y turísticos"
+      ],
+      "needs": [
+        "documentación de programas",
+        "registro institucional",
+        "campañas de servicio público"
+      ],
+      "recurrence": "por_contratación"
+    },
+    {
+      "id": "productoras",
+      "name": "Productoras y agencias",
+      "buyer_types": [
+        "productoras audiovisuales",
+        "agencias de comunicación",
+        "medios de producción"
+      ],
+      "needs": [
+        "equipo local",
+        "segunda unidad",
+        "registro territorial",
+        "producción en locación"
+      ],
+      "recurrence": "por_proyecto"
+    }
+  ],
+  "evidence_policy": "Los segmentos son hipótesis de prospección. No equivalen a prospectos verificados ni a compradores con presupuesto confirmado."
+}

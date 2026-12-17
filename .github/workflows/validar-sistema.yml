@@ -35,6 +35,6 @@ jobs:
           node --check assets/app.js
       - name: Verificar estructura
         run: |
-          for file in README.md docs/mandato.md docs/organigrama.md docs/metodologia-oportunidades.md docs/operacion-y-seguridad.md index.html assets/app.js assets/styles.css tools/check_sources.py tools/collect_market_signals.py docs/inteligencia-local-y-mercado.md docs/oportunidad-bodega-malma.md docs/registro-profesional-encine.md docs/politica-inversion-calculadora.md data/inteligencia-local-config.json data/mercado-observado.json data/redes-publicas.json .github/workflows/inteligencia-local.yml .github/ISSUE_TEMPLATE/senal-local.yml; do
+          for file in README.md docs/mandato.md docs/organigrama.md docs/metodologia-oportunidades.md docs/operacion-y-seguridad.md index.html assets/app.js assets/styles.css tools/check_sources.py tools/collect_market_signals.py docs/inteligencia-local-y-mercado.md docs/oportunidad-bodega-malma.md docs/registro-profesional-encine.md docs/politica-inversion-calculadora.md docs/paquetes-comerciales-ocarina.md docs/criterios-decision-inversion-eventos-historias.md data/inteligencia-local-config.json data/mercado-observado.json data/redes-publicas.json .github/workflows/inteligencia-local.yml .github/ISSUE_TEMPLATE/senal-local.yml; do
             test -f "$file" || { echo "Falta $file"; exit 1; }
           done

@@ -87,7 +87,7 @@ def noticias():
                 if any(t in low for t in story_terms): categories.append("historia")
                 if any(t in low for t in buyer_terms): categories.append("comercial")
                 s=n.find("source")
-                out["items"].append({"query":q,"title":title,"url":n.findtext("link"),"published":published,"publisher":s.text if s is not None else None,"categories":categories or ["revisar"],"status":"indicio_no_verificado","territory_hint":next((t for t in ["San Patricio del Chañar","Campo Grande","Barda del Medio","Contralmirante Cordero"] if t.casefold() in low),"territorio pendiente de verificación")})
+                out["items"].append({"query":q,"title":title,"url":n.findtext("link"),"published":published,"publisher":s.text if s is not None else None,"categories":categories or ["revisar"],"status":"indicio_no_verificado","territory_hint":next((t for t in ["San Patricio del Chañar","Campo Grande","Barda del Medio","Contralmirante Cordero"] if t.casefold() in low),"territorio pendiente de verificación"),"territory_status":"localidad_mencionada_no_verificada" if any(t.casefold() in low for t in ["San Patricio del Chañar","Campo Grande","Barda del Medio","Contralmirante Cordero"]) else "ubicacion_no_verificada","territory_status":"localidad_mencionada_no_verificada" if any(t.casefold() in low for t in ["San Patricio del Chañar","Campo Grande","Barda del Medio","Contralmirante Cordero"]) else "ubicacion_no_verificada"})
         except Exception as e:
             out.setdefault("errors",[]).append({"query":q,"error":type(e).__name__})
         time.sleep(.35)
@@ -113,10 +113,10 @@ def decision_engine(market,web):
     queries=market.get("queries",[])
     usable=[q for q in queries if q.get("status")=="ok" and str(q.get("purpose","")).startswith("benchmark") and q.get("prices",{}).get("sample_size",0)>=5]
     prices_available=bool(usable)
-    commercial_signals=[x for x in web.get("items",[]) if "comercial" in x.get("categories",[]) and "ubicación no confirmada" not in x.get("territory_hint","") and is_recent(x,45)]
+    commercial_signals=[x for x in web.get("items",[]) if "comercial" in x.get("categories",[]) and x.get("territory_status")=="ubicacion_verificada" and is_recent(x,45)]
     event_mentions=[x for x in web.get("items",[]) if "evento" in x.get("categories",[]) and is_recent(x,21)]
     event_signals=[]
-    story_signals=[x for x in web.get("items",[]) if "historia" in x.get("categories",[]) and "ubicación no confirmada" not in x.get("territory_hint","") and is_recent(x,60)]
+    story_signals=[x for x in web.get("items",[]) if "historia" in x.get("categories",[]) and x.get("territory_status")=="ubicacion_verificada" and is_recent(x,60)]
     if not prices_available:
         investment={"verdict":"NO INVERTIR TODAVÍA","confidence":"baja","reason":"No hay una muestra de precios suficientemente sólida y verificable. Además, el radar todavía no acredita demanda pagadora ni recuperación de la inversión.","next_step":"No comprar equipo por impulso. Conseguir 2-3 pedidos o compromisos comerciales concretos, cotizar el alquiler/tercerización y calcular cuántos trabajos pagan el equipo."}
     else:

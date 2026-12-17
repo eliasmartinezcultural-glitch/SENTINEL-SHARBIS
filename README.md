@@ -31,3 +31,10 @@ Criterios de inversión y oportunidades: docs/criterios-decision-inversion-event
 
 ## Automatizaciones y límites
 Validación de JSON y Python, publicación con GitHub Pages, monitor técnico de fuentes y radar diario de mercado. La API de Mercado Libre puede requerir token; si es necesario, guardar MELI_ACCESS_TOKEN como secreto del repositorio. Nunca guardar tokens en archivos. Los ocho roles son funciones documentadas, no agentes autónomos con IA conectada. Ninguna propuesta, contrato, gasto, pago o publicación se ejecuta sin autorización del fundador.
+
+
+## Decisión de inversión y prospección
+- La calculadora compra/alquiler del panel no guarda datos ni envía información; sirve para probar escenarios con trabajos confirmados.
+- No se recomienda comprar sin margen neto, trabajos confirmados, cotizaciones comparables y reserva operativa.
+- Prospectos se registran como hipótesis hasta verificar necesidad, presupuesto y decisor.
+- Eventos anunciados no implican contratos audiovisuales. La cobertura gratuita no se usa como mecanismo de prospección por defecto.

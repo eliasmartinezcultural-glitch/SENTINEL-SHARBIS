@@ -1,6 +1,7 @@
 import json, os, statistics, time, urllib.parse, urllib.request, urllib.error
 import xml.etree.ElementTree as ET
-from datetime import datetime, timezone
+from email.utils import parsedate_to_datetime
+from datetime import datetime, timezone, timedelta
 from pathlib import Path
 ROOT=Path(__file__).resolve().parents[1]
 CFG=json.loads((ROOT/"data/inteligencia-local-config.json").read_text(encoding="utf-8"))
@@ -36,15 +37,27 @@ def mercado():
  if not any(x["status"]=="ok" for x in out["queries"]):out["status"]="sin_datos"
  return out
 def noticias():
- out={"source":"Google News RSS","observed_at":NOW,"status":"ok","items":[],"limitations":["Solo páginas y noticias indexadas; no es acceso exhaustivo a redes sociales.","Verificar cada resultado antes de tratarlo como hecho."]}
+ cutoff=datetime.now(timezone.utc)-timedelta(days=120)
+ excluded=("candidato","candidata","elecciones","elección","partido político","campaña electoral","concejal","bloque político","policía","policial","robo","delito","crimen","accidente","asesinato","homicidio","fiscalía","denuncia penal")
+ out={"source":"Google News RSS","observed_at":NOW,"status":"ok","lookback_days":120,"excluded_by_editorial_policy":0,"items":[],"limitations":["Solo páginas y noticias indexadas; no es acceso exhaustivo a redes sociales.","Verificar cada resultado antes de tratarlo como hecho."]}
  for q in CFG["public_web"]["queries"]:
-  url="https://news.google.com/rss/search?"+urllib.parse.urlencode({"q":q,"hl":"es-419","gl":"AR","ceid":"AR:es-419"})
+  url="https://news.google.com/rss/search?"+urllib.parse.urlencode({"q":q+" after:"+cutoff.strftime("%Y-%m-%d"),"hl":"es-419","gl":"AR","ceid":"AR:es-419"})
   try:
    req=urllib.request.Request(url,headers={"User-Agent":UA})
    with urllib.request.urlopen(req,timeout=25) as r:root=ET.fromstring(r.read())
-   for n in root.findall("./channel/item")[:10]:
+   for n in root.findall("./channel/item")[:15]:
+    title=n.findtext("title") or ""
+    if any(term in title.casefold() for term in excluded):
+     out["excluded_by_editorial_policy"]+=1
+     continue
+    published=n.findtext("pubDate") or ""
+    try:
+     dt=parsedate_to_datetime(published)
+     if dt.tzinfo is None:dt=dt.replace(tzinfo=timezone.utc)
+     if dt<cutoff:continue
+    except Exception:pass
     s=n.find("source")
-    out["items"].append({"query":q,"title":n.findtext("title"),"url":n.findtext("link"),"published":n.findtext("pubDate"),"publisher":s.text if s is not None else None,"status":"indicio_no_verificado"})
+    out["items"].append({"query":q,"title":title,"url":n.findtext("link"),"published":published,"publisher":s.text if s is not None else None,"status":"indicio_no_verificado"})
   except Exception as e:out.setdefault("errors",[]).append({"query":q,"error":type(e).__name__})
   time.sleep(.4)
  seen=set();unique=[]

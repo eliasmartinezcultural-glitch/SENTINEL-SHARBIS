@@ -1,0 +1,46 @@
+{
+  "schema_version": "1.0.0",
+  "last_updated": null,
+  "indicators": [
+    {
+      "id": "poblacion",
+      "label": "Población",
+      "value": null,
+      "unit": "personas",
+      "period": null,
+      "territory": "San Patricio del Chañar",
+      "source_id": "indec",
+      "status": "pendiente"
+    },
+    {
+      "id": "empleo",
+      "label": "Empleo registrado",
+      "value": null,
+      "unit": "",
+      "period": null,
+      "territory": "Neuquén",
+      "source_id": "neuquen-estadistica",
+      "status": "pendiente"
+    },
+    {
+      "id": "actividad-hidrocarburos",
+      "label": "Actividad hidrocarburífera",
+      "value": null,
+      "unit": "",
+      "period": null,
+      "territory": "Región Vaca Muerta",
+      "source_id": "neuquen-gobierno",
+      "status": "pendiente"
+    },
+    {
+      "id": "superficie-fruticola",
+      "label": "Superficie frutícola",
+      "value": null,
+      "unit": "hectáreas",
+      "period": null,
+      "territory": "San Patricio del Chañar",
+      "source_id": "neuquen-estadistica",
+      "status": "pendiente"
+    }
+  ]
+}

@@ -87,7 +87,7 @@ def noticias():
                 if any(t in low for t in story_terms): categories.append("historia")
                 if any(t in low for t in buyer_terms): categories.append("comercial")
                 s=n.find("source")
-                out["items"].append({"query":q,"title":title,"url":n.findtext("link"),"published":published,"publisher":s.text if s is not None else None,"categories":categories or ["revisar"],"status":"indicio_no_verificado","territory_hint":next((t for t in ["San Patricio del Chañar","Añelo","Centenario","Vista Alegre","Neuquén"] if t.casefold() in low),"Neuquén / región (ubicación no confirmada)")})
+                out["items"].append({"query":q,"title":title,"url":n.findtext("link"),"published":published,"publisher":s.text if s is not None else None,"categories":categories or ["revisar"],"status":"indicio_no_verificado","territory_hint":next((t for t in ["San Patricio del Chañar","Campo Grande","Barda del Medio","Contralmirante Cordero"] if t.casefold() in low),"territorio pendiente de verificación")})
         except Exception as e:
             out.setdefault("errors",[]).append({"query":q,"error":type(e).__name__})
         time.sleep(.35)
@@ -123,16 +123,16 @@ def decision_engine(market,web):
         investment={"verdict":"EVALUAR, NO AUTORIZAR COMPRA","confidence":"media-baja","reason":"Hay referencias de precios publicados, pero no prueban ventas, demanda local ni retorno. Se necesita validar equivalencia técnica y comprador.","next_step":"Comparar tres alternativas equivalentes, pedir cotización local y estimar recuperación con trabajos confirmados antes de comprar."}
     return {
         "investment":investment,
-        "events":{"count":len(event_signals),"signals":event_signals,"mentions_requiring_review":len(event_mentions),"rule":"Los resultados RSS que mencionan eventos no se publican como agenda confirmada. Solo entran al panel de eventos cuando se verifica fecha futura, localidad, fuente del organizador y canal de contacto."},
-        "commercial_needs":{"count":len(commercial_signals),"signals":commercial_signals[:10],"rule":"No inferir presupuesto ni intención de compra a partir de una noticia."},
+        "events":{"count":len(event_signals),"signals":event_signals,"mentions_requiring_review":len(event_mentions),"rule":"Los resultados RSS son indicios. Solo publicar como evento futuro si una fuente organizadora confirma fecha posterior a la fecha de ejecución, localidad, horario y canal de contacto. Las convocatorias requieren fuente oficial, bases y fecha límite futura; si falta un dato, estado pendiente_de_verificacion."},
+        "commercial_needs":{"count":len(commercial_signals),"signals":commercial_signals[:10],"rule":"No inferir presupuesto ni intención de compra a partir de una noticia. Solo calificar como local si la ubicación se verifica dentro del radio de 30 km; los demás resultados quedan pendientes o se excluyen."},
         "stories":{"count":len(story_signals),"signals":story_signals[:10],"rule":"Priorizar historias con valor territorial, protagonista accesible, permiso y posibilidad de producir una pieza reutilizable."},
-        "operating_rule":"Máximo cinco prioridades activas. La recomendación debe incluir evidencia, fecha, costo/tiempo, ingreso potencial verificable y siguiente paso."
+        "operating_rule":"Máximo cinco prioridades activas. La recomendación debe incluir evidencia, fecha, costo/tiempo, ingreso potencial verificable y siguiente paso. No incluir convocatorias vencidas ni oportunidades fuera del radio local sin etiqueta explícita de contexto externo."
     }
 
 def main():
     market=mercado()
     web=noticias()
-    report={"schema_version":"1.1.0","generated_at":NOW.isoformat(),"territory":CFG["base_territory"],"expansion_territories":CFG["expansion_territories"],"marketplace":market,"public_web":web,"social_networks":{"status":"requiere_captura_de_URLs_publicas","message":"No se automatiza el acceso a Facebook/Instagram; registrar enlaces públicos para revisión."},"decisions":decision_engine(market,web),"interpretation":"Señales exploratorias; no equivalen a ventas, demanda confirmada, clientes ni presupuestos."}
+    report={"schema_version":"1.2.0","generated_at":NOW.isoformat(),"reference_date":NOW.date().isoformat(),"territory":CFG["base_territory"],"territory_definition":CFG.get("territory",{}),"expansion_territories":CFG["expansion_territories"],"marketplace":market,"public_web":web,"social_networks":{"status":"requiere_captura_de_URLs_publicas","message":"No se automatiza el acceso a Facebook/Instagram; registrar enlaces públicos para revisión."},"decisions":decision_engine(market,web),"interpretation":"Señales exploratorias; no equivalen a ventas, demanda confirmada, clientes ni presupuestos."}
     (ROOT/"data/mercado-observado.json").write_text(json.dumps(report,ensure_ascii=False,indent=2)+"\n",encoding="utf-8")
     lines=["# Inteligencia local Ocarina","", "- Consultas Mercado Libre con datos: "+str(sum(x["status"]=="ok" for x in market["queries"]))+"/"+str(len(market["queries"])),"- Señales web indexadas: "+str(len(web["items"])),"- Eventos/ferias detectados como indicios: "+str(report["decisions"]["events"]["count"]),"- Necesidades comerciales detectadas como indicios: "+str(report["decisions"]["commercial_needs"]["count"]),"- Historias posibles detectadas: "+str(report["decisions"]["stories"]["count"]),"","## Decisión de inversión","", "**"+report["decisions"]["investment"]["verdict"]+"** — "+report["decisions"]["investment"]["reason"],"",report["decisions"]["investment"]["next_step"],"","| Búsqueda | Avisos | Mediana publicada | Estado |","|---|---:|---:|---|"]
     for q in market["queries"]:

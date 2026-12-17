@@ -1,7 +1,35 @@
 {
   "schema_version": "1.0.0",
   "last_reviewed": null,
-  "items": [],
+  "items": [
+    {
+      "title": "Ohlala Diseña - feria de diseño patagónico",
+      "type": "evento / posible cobertura editorial y comercial",
+      "due_date": "2026-12-19",
+      "status": "evento anunciado; necesidad audiovisual no confirmada",
+      "related_opportunity_id": null,
+      "decision_required": "Decidir si conviene una cobertura breve de portfolio o contactar al organizador para consultar necesidades y acreditación.",
+      "next_action": "Revisar logística, permiso de filmación, proveedor audiovisual existente y posibilidad real de generar contactos comerciales. Evento: 19 y 20/12, 17 a 22, Centro de Convenciones Domuyo, Neuquén capital."
+    },
+    {
+      "title": "Neuquén Emprende - edición navideña y Confluencia de Sabores",
+      "type": "evento / observación de economía creativa y emprendedora",
+      "due_date": "2026-12-19",
+      "status": "evento anunciado; necesidad audiovisual no confirmada",
+      "related_opportunity_id": null,
+      "decision_required": "Evaluar si tiene valor documental/comercial y si existe una contraparte que contrate producción.",
+      "next_action": "Confirmar agenda y permisos con organización municipal. Evento anunciado para 19 y 20/12 en Parque Jaime de Nevares, Neuquén capital."
+    },
+    {
+      "title": "Parador Punto Joven - ciclo de artistas y emprendedores",
+      "type": "ciclo cultural / monitoreo de oportunidades",
+      "due_date": "2026-12-18",
+      "status": "ciclo en marcha; convocatoria artística abierta según anuncio",
+      "related_opportunity_id": null,
+      "decision_required": "Evaluar una pieza documental sobre artistas emergentes y emprendedores; no asumir que existe presupuesto audiovisual.",
+      "next_action": "Verificar continuidad de fechas, requisitos de participación y permiso de registro. La fuente informa continuidad viernes y sábados hasta febrero."
+    }
+  ],
   "fields": [
     "title",
     "type",

@@ -106,3 +106,12 @@ Para convertir un sector en prospectos concretos:
 - **P5:** revisar mensualmente ANIDE, Neuquén Financia, CFI y compras públicas.
 
 No convertir todas estas líneas en tareas simultáneas. Mantener máximo cinco prioridades activas y elegir una acción semanal que acerque a un comprador o a un activo comercial reutilizable.
+
+
+## 8. Señal comercial local — Bodega Malma (17/12/2026)
+
+Sunset Malma está anunciado para el 19/12/2026 de 19:00 a 01:00 en Bodega Malma, San Patricio del Chañar. Agenda regional: https://www.culturanqn.com.ar/eventos/cmxkgag260018md028kuvlztk. Corroboración periodística: https://www.rionegro.com.ar/contenido-de-marca/vuelve-sunset-malma-una-cita-para-disfrutar-del-atardecer-mas-lindo-de-la-patagonia-4822405/. El directorio turístico Yvera publica eventos@bodegamalma.com: https://mapadesabores.yvera.tur.ar/neuquen/bodegas/711. **Estado:** evento confirmado; necesidad de cobertura y presupuesto no confirmados. Consultar antes de producir o trasladarse.
+
+## 9. ENCINE — puerta de entrada profesional
+
+El registro audiovisual provincial requiere residencia en Neuquén y haber ocupado un rol en la cadena audiovisual o de videojuegos. Solicita CV, foto, rubros demostrables y presentación breve. Fuente: https://encine.neuquen.gov.ar/registro-audiovisual/. Es una acción de bajo costo potencialmente útil para visibilidad y networking, no una promesa de contratación.

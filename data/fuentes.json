@@ -141,6 +141,86 @@
       "frequency": "consulta manual",
       "trust": "documentación oficial Meta",
       "note": "Acceso restringido a investigación y limitaciones de descarga; no usar como scraper comercial."
+    },
+    {
+      "id": "municipio-anelo",
+      "name": "Municipalidad de Añelo",
+      "category": "agenda, cultura, producción y contrataciones",
+      "url": "https://munianelo.neuquen.gob.ar/",
+      "territory": "Añelo, Neuquén",
+      "frequency": "continua",
+      "trust": "fuente oficial",
+      "note": "Fuente incorporada al radar. Confirmar la fecha y el contenido en la publicación original antes de actuar."
+    },
+    {
+      "id": "municipio-centenario",
+      "name": "Municipalidad de Centenario",
+      "category": "agenda cultural, ferias, actividades y servicios",
+      "url": "https://www.centenario.gov.ar/",
+      "territory": "Centenario, Neuquén",
+      "frequency": "continua",
+      "trust": "fuente oficial",
+      "note": "Fuente incorporada al radar. Confirmar la fecha y el contenido en la publicación original antes de actuar."
+    },
+    {
+      "id": "municipio-neuquen-capital",
+      "name": "Municipalidad de Neuquén",
+      "category": "agenda cultural, eventos, turismo y contrataciones",
+      "url": "https://www.neuquencapital.gov.ar/",
+      "territory": "Neuquén capital",
+      "frequency": "continua",
+      "trust": "fuente oficial",
+      "note": "Fuente incorporada al radar. Confirmar la fecha y el contenido en la publicación original antes de actuar."
+    },
+    {
+      "id": "cultura-neuquen",
+      "name": "Secretaría de Cultura de Neuquén",
+      "category": "convocatorias, festivales, formación y agenda cultural",
+      "url": "https://www.neuqueninforma.gob.ar/",
+      "territory": "Neuquén provincial",
+      "frequency": "según publicación",
+      "trust": "fuente oficial provincial",
+      "note": "Fuente incorporada al radar. Confirmar la fecha y el contenido en la publicación original antes de actuar."
+    },
+    {
+      "id": "neuquentur",
+      "name": "NeuquénTur",
+      "category": "turismo, fiestas populares y calendario de eventos",
+      "url": "https://neuquentur.gob.ar/",
+      "territory": "Neuquén provincial",
+      "frequency": "según publicación",
+      "trust": "organismo provincial",
+      "note": "Fuente incorporada al radar. Confirmar la fecha y el contenido en la publicación original antes de actuar."
+    },
+    {
+      "id": "compras-neuquen",
+      "name": "Portal de Compras y Contrataciones de Neuquén",
+      "category": "licitaciones, servicios y contrataciones públicas",
+      "url": "https://www.neuquen.gov.ar/",
+      "territory": "Neuquén provincial",
+      "frequency": "según publicación",
+      "trust": "fuente oficial; localizar procedimiento vigente",
+      "note": "Fuente incorporada al radar. Confirmar la fecha y el contenido en la publicación original antes de actuar."
+    },
+    {
+      "id": "agenda-centenario",
+      "name": "Agenda Cultural de Centenario - Municipalidad",
+      "category": "eventos, cine, teatro, música, ferias y cultura",
+      "url": "https://www.centenario.gov.ar/noticias/",
+      "territory": "Centenario y corredor regional",
+      "frequency": "semanal / según publicación",
+      "trust": "fuente municipal",
+      "note": "Fuente incorporada al radar. Confirmar la fecha y el contenido en la publicación original antes de actuar."
+    },
+    {
+      "id": "turismo-neuquen",
+      "name": "Ministerio de Turismo de Neuquén",
+      "category": "destinos, actividades, fiestas y prestadores",
+      "url": "https://www.neuquen.gov.ar/",
+      "territory": "Neuquén provincial",
+      "frequency": "según publicación",
+      "trust": "fuente oficial; portal institucional",
+      "note": "Fuente incorporada al radar. Confirmar la fecha y el contenido en la publicación original antes de actuar."
     }
   ]
 }

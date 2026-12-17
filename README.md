@@ -1,47 +1,73 @@
 # OCARINA | Sistema Estratégico
 
-Sistema operativo de inteligencia, dirección y desarrollo para **Ocarina Producciones**.
+Centro de dirección, inteligencia territorial, desarrollo comercial y gestión de proyectos de **Ocarina Producciones**.
 
 ## Mandato rector
 
-Ocarina Producciones es el único centro estratégico de este sistema. Su propósito es fortalecer su independencia profesional y económica, conseguir clientes, construir ingresos recurrentes, desarrollar alianzas, identificar financiamiento y convertir oportunidades verificables en resultados.
+Ocarina Producciones es el único centro estratégico del sistema. El objetivo es fortalecer su independencia profesional y económica mediante clientes, ingresos recurrentes, alianzas, financiamiento pertinente y proyectos sostenibles.
 
-La actividad laboral de su fundador en radio queda fuera del organigrama, de los objetivos y de las prioridades del sistema. No es una unidad de negocio de Ocarina ni un eje de planificación.
+La relación laboral del fundador con la radio está expresamente excluida del organigrama, las prioridades y los indicadores. El fundador es propietario y autoridad final de Ocarina.
 
-## Principios
+## Panel de control
 
-1. Ocarina primero: toda oportunidad debe evaluarse por su contribución a Ocarina.
-2. Evidencia antes que entusiasmo: ninguna oportunidad se presenta como confirmada sin fuente, fecha y verificación.
-3. Comprador antes que proyecto: identificar quién paga, por qué y bajo qué mecanismo.
-4. Acción antes que informes: cada análisis debe terminar en una decisión o siguiente paso.
-5. Control del fundador: el sistema recomienda y prepara; no compromete dinero, firma acuerdos ni contacta terceros sin autorización.
-6. Protección de foco: máximo cinco prioridades activas y revisión periódica de proyectos.
-7. Separación de identidades: Ocarina, marca personal y empleo en radio no se confunden.
-8. No inventar: prohibido inventar contactos, precios, estadísticas, convocatorias, presupuestos o resultados.
+El panel está construido en HTML, CSS y JavaScript estático y se publica con GitHub Pages:
 
-## Estructura inicial
+- Panel ejecutivo: `index.html`.
+- Equipo funcional: ocho roles coordinados.
+- Radar de oportunidades: `data/oportunidades.json`.
+- Cartera comercial: `data/prospectos.json`.
+- Portafolio: `data/proyectos.json`.
+- Agenda y decisiones: `data/agenda.json`, `data/decisiones.json`.
+- Fuentes públicas: `data/fuentes.json`.
+- Indicadores: `data/indicadores.json`.
 
-- Secretaría Ejecutiva
-- Dirección Estratégica
-- Inteligencia Territorial y de Oportunidades
-- Desarrollo Comercial y Alianzas
-- Formulación y Gestión de Proyectos
-- Administración y Sostenibilidad Económica
-- Comunicación y Posicionamiento
-- Auditoría y Control de Calidad
+## Ingreso estructurado de información
 
-## Estado de implementación
+En la pestaña Issues del repositorio se pueden usar formularios para:
+- Registrar oportunidades.
+- Incorporar prospectos comerciales.
+- Preparar decisiones que requieren aprobación del fundador.
 
-Esta primera versión establece el mandato, la gobernanza, los roles, el método de evaluación, los registros y las validaciones técnicas. Las fuentes externas y las automatizaciones de investigación se incorporarán gradualmente, después de verificar disponibilidad, frecuencia de actualización y condiciones de uso.
+Los formularios deben contener información pública y verificable. No incluir datos sensibles ni credenciales.
 
-## Uso
+## Automatizaciones
 
-- Leer `docs/mandato.md` y `docs/organigrama.md`.
-- Registrar oportunidades en `data/oportunidades.json`.
-- Mantener el perfil en `data/perfil-estrategico.json`.
-- Consultar la interfaz de trabajo en `index.html`.
-- Ejecutar validaciones con GitHub Actions o localmente con Python 3.
+- `.github/workflows/validar-sistema.yml`: valida JSON, estructura y sintaxis Python en cada cambio.
+- `.github/workflows/publicar-pages.yml`: prepara y publica solo el panel, sus recursos y los datos destinados a visualización pública.
+- `.github/workflows/monitor-fuentes.yml`: revisa diariamente la disponibilidad técnica de las fuentes registradas y genera un artefacto de auditoría.
 
-## Seguridad y límites
+El monitor comprueba disponibilidad HTTP, no valida el contenido, la vigencia de convocatorias ni la exactitud de estadísticas.
 
-Este repositorio no debe almacenar tokens, contraseñas, claves privadas, datos personales sensibles ni credenciales de terceros. Toda acción externa con consecuencias económicas, legales o reputacionales requiere aprobación explícita del fundador.
+## Estructura del equipo
+
+1. Secretaría Ejecutiva.
+2. Dirección Estratégica.
+3. Inteligencia Territorial y de Oportunidades.
+4. Desarrollo Comercial y Alianzas.
+5. Formulación y Gestión de Proyectos.
+6. Administración y Sostenibilidad Económica.
+7. Comunicación y Posicionamiento.
+8. Auditoría y Control de Calidad.
+
+Los roles son funciones del sistema, no personas contratadas ni agentes autónomos externos ya desplegados.
+
+## Reglas de operación
+
+- Evidencia antes que entusiasmo.
+- Comprador o financiador identificable antes de invertir esfuerzo.
+- Máximo cinco prioridades activas.
+- No inventar contactos, cifras, precios, convocatorias ni resultados.
+- El sistema investiga y prepara; el fundador autoriza gastos, contratos, envíos, publicaciones y compromisos externos.
+- Proteger la caja y medir horas, costos, margen, riesgo y continuidad.
+- Separar Ocarina, marca personal y empleo del fundador.
+
+## Documentación
+
+- `docs/mandato.md`
+- `docs/organigrama.md`
+- `docs/metodologia-oportunidades.md`
+- `docs/operacion-y-seguridad.md`
+
+## Estado real
+
+La estructura, los registros iniciales, el panel, los formularios y los workflows están incorporados. La base de prospectos, oportunidades, proyectos e indicadores comienza vacía de forma deliberada: no se cargan datos ficticios. La conexión a fuentes de contenido y la investigación comercial profunda son etapas posteriores que requieren validación específica.

@@ -36,7 +36,7 @@ async function loadData(){
   render("market-prices",queries.filter(x=>x.status==="ok").map(x=>[x.query,x.count,money(x.prices?.median),x.prices?.sample_size||0]),4,"Todavía no hay precios consultados. Ejecutar el radar local.");
   const publicItems=list(market.public_web,"items");
   const newsEl=document.getElementById("public-signals");
-  if(newsEl)newsEl.innerHTML=publicItems.slice(0,12).map(x=>'<article class="signal-card"><span>'+safe(x.publisher||"Fuente web pública")+'</span><h3>'+safe(x.title)+'</h3><small>'+safe(x.published||x.due_date||"Fecha no informada")+'</small><a href="'+safe(x.url||x.source_url)+'" target="_blank" rel="noopener noreferrer">Abrir fuente ↗</a></article>').join("")||'<p class="empty">No hay señales web registradas. Ejecutar el primer barrido.</p>';
+  if(newsEl)newsEl.innerHTML=publicItems.slice(0,12).map(x=>'<article class="signal-card"><span>'+safe(x.publisher||"Fuente web pública")+'</span><h3>'+safe(x.title)+'</h3><small>'+safe([x.published||x.due_date,x.event_time,x.location].filter(Boolean).join(" · ")||"Fecha no informada")+'</small><a href="'+safe(x.url||x.source_url)+'" target="_blank" rel="noopener noreferrer">Abrir fuente ↗</a></article>').join("")||'<p class="empty">No hay señales web registradas. Ejecutar el primer barrido.</p>';
   const marketDecisions=market.decisions||{};
   const investment=marketDecisions.investment||{};
   const verdict=document.getElementById("investment-verdict");

@@ -27,7 +27,9 @@ El recolector diario genera informes y propone cambios mediante Pull Request. Lo
 - Automatizaciones: .github/workflows/
 - Recolectores: tools/
 
-Criterios de inversión y oportunidades: docs/criterios-decision-inversion-eventos-historias.md.\n\nDocumentación central: docs/mandato.md, docs/catalogo-servicios.md, docs/mapa-mercado-y-oportunidades.md, docs/manual-operativo-simple.md, docs/inteligencia-local-y-mercado.md, docs/oportunidad-bodega-malma.md, docs/registro-profesional-encine.md y docs/politica-inversion-calculadora.md.
+Criterios de inversión y oportunidades: docs/criterios-decision-inversion-eventos-historias.md.
+
+Documentación central: docs/mandato.md, docs/catalogo-servicios.md, docs/mapa-mercado-y-oportunidades.md, docs/manual-operativo-simple.md, docs/inteligencia-local-y-mercado.md, docs/oportunidad-bodega-malma.md, docs/registro-profesional-encine.md y docs/politica-inversion-calculadora.md y docs/paquetes-comerciales-ocarina.md.
 
 ## Automatizaciones y límites
 Validación de JSON, Python y JavaScript, publicación con GitHub Pages, monitor técnico de fuentes y radar diario de mercado. La API de Mercado Libre puede requerir token; si es necesario, guardar MELI_ACCESS_TOKEN como secreto del repositorio. Nunca guardar tokens en archivos. Los ocho roles son funciones documentadas, no agentes autónomos con IA conectada. Ninguna propuesta, contrato, gasto, pago o publicación se ejecuta sin autorización del fundador.

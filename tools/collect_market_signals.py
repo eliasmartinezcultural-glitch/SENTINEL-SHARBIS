@@ -103,7 +103,7 @@ def noticias():
 
 def decision_engine(market,web):
     queries=market.get("queries",[])
-    usable=[q for q in queries if q.get("status")=="ok" and q.get("prices",{}).get("sample_size",0)>=5]
+    usable=[q for q in queries if q.get("status")=="ok" and str(q.get("purpose","")).startswith("benchmark") and q.get("prices",{}).get("sample_size",0)>=5]
     prices_available=bool(usable)
     commercial_signals=[x for x in web.get("items",[]) if "comercial" in x.get("categories",[])]
     event_signals=[x for x in web.get("items",[]) if "evento" in x.get("categories",[])]

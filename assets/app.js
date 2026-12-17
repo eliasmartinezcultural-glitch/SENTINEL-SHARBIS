@@ -1,30 +1,41 @@
 async function loadData(){
-  const count=(data)=>Array.isArray(data)?data.length:0;
-  try{
-    const [opRes,decisionRes]=await Promise.all([
-      fetch("data/oportunidades.json",{cache:"no-store"}),
-      fetch("data/decisiones.json",{cache:"no-store"})
-    ]);
-    if(!opRes.ok||!decisionRes.ok) throw new Error("No se pudieron leer los registros");
-    const opData=await opRes.json();
-    const decisionData=await decisionRes.json();
-    const opportunities=opData.opportunities||[];
-    document.getElementById("op-count").textContent=count(opportunities);
-    document.getElementById("decision-count").textContent=count(decisionData.decisions||[]);
-    const tbody=document.getElementById("opportunities");
-    if(!opportunities.length){
-      tbody.innerHTML='<tr><td colspan="5" class="empty">Todavía no hay oportunidades verificadas registradas. El radar está preparado para recibir datos.</td></tr>';
-      return;
-    }
-    tbody.innerHTML=opportunities.map(item=>{
-      const safe=(value)=>String(value??"—").replace(/[&<>"']/g,char=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[char]));
-      return '<tr><td><strong>'+safe(item.title)+'</strong></td><td>'+safe(item.territory)+'</td><td><span class="status">'+safe(item.status)+'</span></td><td>'+safe(item.priority)+'</td><td>'+safe(item.deadline)+'</td></tr>';
-    }).join("");
-  }catch(error){
-    document.getElementById("op-count").textContent="—";
-    document.getElementById("decision-count").textContent="—";
-    document.getElementById("opportunities").innerHTML='<tr><td colspan="5" class="empty">No fue posible cargar los registros. Revisar publicación y rutas de datos.</td></tr>';
-    console.error(error);
-  }
+ const files=["oportunidades","decisiones","prospectos","proyectos","agenda","fuentes"];
+ const data={};
+ try{
+  await Promise.all(files.map(async name=>{
+   const response=await fetch("data/"+name+".json",{cache:"no-store"});
+   if(!response.ok) throw new Error("No se pudo leer data/"+name+".json");
+   data[name]=await response.json();
+  }));
+  const list=(object,key)=>Array.isArray(object?.[key])?object[key]:[];
+  const safe=value=>String(value??"—").replace(/[&<>"']/g,char=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[char]));
+  const set=(id,value)=>{const el=document.getElementById(id);if(el)el.textContent=value;};
+  const render=(id,rows,columns,empty)=>{
+   const el=document.getElementById(id);if(!el)return;
+   if(!rows.length){el.innerHTML='<tr><td colspan="'+columns+'" class="empty">'+empty+'</td></tr>';return;}
+   el.innerHTML=rows.map(row=>'<tr>'+row.map(cell=>'<td>'+safe(cell)+'</td>').join("")+'</tr>').join("");
+  };
+  const opportunities=list(data.oportunidades,"opportunities");
+  const decisions=list(data.decisiones,"decisions");
+  const prospects=list(data.prospectos,"prospects");
+  const projects=list(data.proyectos,"projects");
+  const agenda=list(data.agenda,"items");
+  const sources=list(data.fuentes,"sources");
+  set("op-count",opportunities.length);set("decision-count",decisions.length);
+  set("prospect-count",prospects.length);set("project-count",projects.length);
+  set("agenda-count",agenda.filter(x=>x.status!=="completed"&&x.status!=="closed").length);
+  set("source-count",sources.length);
+  render("opportunities",opportunities.map(x=>[x.title,x.territory,x.status,x.priority,x.deadline]),5,"Todavía no hay oportunidades verificadas registradas.");
+  render("prospects",prospects.map(x=>[x.organization,x.sector,x.territory,x.relationship_stage,x.next_action]),5,"La cartera comienza vacía: no se inventan clientes ni contactos.");
+  render("projects",projects.map(x=>[x.name,x.beneficiary_or_client,x.funding_or_revenue_model,x.status,x.next_decision]),5,"No hay proyectos cargados en la cartera ejecutiva.");
+  const sourceEl=document.getElementById("sources");
+  sourceEl.innerHTML=sources.map(s=>'<article class="source-card"><div class="source-type">'+safe(s.category)+'</div><h3>'+safe(s.name)+'</h3><p>'+safe(s.territory)+' · '+safe(s.frequency)+'</p><a href="'+safe(s.url)+'" target="_blank" rel="noopener noreferrer">Consultar fuente ↗</a></article>').join("");
+ }catch(error){
+  ["op-count","decision-count","prospect-count","project-count","agenda-count","source-count"].forEach(id=>setError(id));
+  console.error(error);
+  ["opportunities","prospects","projects"].forEach(id=>{const el=document.getElementById(id);if(el)el.innerHTML='<tr><td colspan="5" class="empty">Error al cargar registros. Revisar archivos JSON y publicación.</td></tr>';});
+  const sourceEl=document.getElementById("sources");if(sourceEl)sourceEl.textContent="No fue posible cargar el registro de fuentes.";
+ }
 }
+function setError(id){const el=document.getElementById(id);if(el)el.textContent="!";}
 document.addEventListener("DOMContentLoaded",loadData);

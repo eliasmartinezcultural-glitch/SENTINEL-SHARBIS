@@ -59,4 +59,36 @@ async function loadData(){
  }
 }
 function setError(id){const el=document.getElementById(id);if(el)el.textContent="!";}
-document.addEventListener("DOMContentLoaded",loadData);
+
+function setupInvestmentCalculator(){
+ const ids=["cost","capital","expenses","margin","jobs","rent"];
+ const get=id=>Number(document.getElementById("calc-"+id)?.value||0);
+ const button=document.getElementById("calc-run");
+ const result=document.getElementById("calc-result");
+ if(!button||!result)return;
+ const fmt=n=>new Intl.NumberFormat("es-AR",{maximumFractionDigits:0}).format(n);
+ button.addEventListener("click",()=>{
+  const v=Object.fromEntries(ids.map(id=>[id,get(id)]));
+  const missing=ids.filter(id=>document.getElementById("calc-"+id)?.value==="");
+  if(missing.length){result.innerHTML="<strong>Faltan datos.</strong><p>Completá los seis campos con cifras reales. Si no conocés un valor, primero cotizalo.</p>";return;}
+  if(v.cost<=0||v.margin<=0){result.innerHTML="<strong>NO COMPRAR.</strong><p>El costo y el margen neto por trabajo deben ser mayores que cero para evaluar recuperación.</p>";return;}
+  const reserve=v.expenses*3;
+  const after=v.capital-v.cost;
+  const jobsToBreakEven=Math.ceil(v.cost/v.margin);
+  const months=v.jobs>0?v.cost/(v.margin*v.jobs):Infinity;
+  const rentTotal=v.rent*v.jobs*12;
+  const affordable=after>=reserve;
+  const demand=v.jobs>=2;
+  const payback=months<=12;
+  let verdict="NO INVERTIR TODAVÍA";
+  let explanation="No hay evidencia suficiente para comprar. Alquilá o tercerizá mientras validás demanda y margen.";
+  if(!demand)explanation="Hay menos de dos trabajos pagos confirmados por mes. La demanda recurrente todavía no justifica inmovilizar capital.";
+  else if(!affordable)explanation="La compra dejaría menos de tres meses de gastos operativos disponibles. Protegé la caja.";
+  else if(!payback)explanation="La recuperación supera doce meses con el volumen confirmado. Conviene alquilar, tercerizar o esperar.";
+  else if(v.rent>0&&v.cost<=rentTotal){verdict="COMPRA PARA EVALUAR";explanation="Los datos ingresados muestran recuperación dentro de doce meses, dos o más trabajos confirmados al mes y caja de reserva. Aún necesitás tres cotizaciones y revisar garantía, mantenimiento e impuestos.";}
+  else {verdict="COMPARAR ANTES DE COMPRAR";explanation="La compra no demuestra ventaja económica frente al alquiler estimado a doce meses. Negociá alquiler por jornada o tercerizá.";}
+  result.innerHTML="<strong>"+verdict+"</strong><p>"+explanation+"</p><ul><li>Trabajos necesarios para recuperar la compra: "+fmt(jobsToBreakEven)+"</li><li>Tiempo estimado de recuperación: "+(Number.isFinite(months)?months.toFixed(1)+" meses":"no calculable sin trabajos confirmados")+"</li><li>Capital restante después de comprar: $ "+fmt(after)+"</li><li>Reserva mínima de tres meses: $ "+fmt(reserve)+"</li><li>Alquiler estimado en 12 meses con el volumen declarado: $ "+fmt(rentTotal)+"</li></ul><small>Resultado matemático basado en tus datos; no confirma que los trabajos se mantengan ni incluye reventa, financiación, impuestos o mantenimiento.</small>";
+ });
+}
+document.addEventListener("DOMContentLoaded",()=>{loadData();setupInvestmentCalculator();});
+

@@ -60,7 +60,7 @@ def noticias():
     excluded=("candidato","candidata","elecciones","elección","partido político","campaña electoral","concejal","bloque político","policía","policial","robo","delito","crimen","accidente","asesinato","homicidio","fiscalía","denuncia penal")
     event_terms=("evento","festival","feria","aniversario","encuentro","muestra","concierto","cine","audiovisual","exposición","jornada","fiesta")
     story_terms=("historia","memoria","productor","productora","emprendimiento","bodega","viñedo","chacra","oficio","artesano","artesana","turismo","patrimonio","comunidad","rural","innovación")
-    buyer_terms=("licitación","contratación","contratar","proveedor","solicita presupuesto","compra de servicios","servicio audiovisual","servicio de fotografía","servicio de filmación","servicio de video","presupuesto")
+    buyer_terms=("servicio audiovisual","servicio de fotografía","servicio de filmación","servicio de video","contratar fotógrafo","contratar videógrafo","productora audiovisual","realizador audiovisual","contenido audiovisual","producción de video","producción audiovisual","comunicación institucional","marketing de contenidos")
     out={"source":"Google News RSS","observed_at":NOW.isoformat(),"status":"ok","lookback_days":days,"excluded_by_editorial_policy":0,"items":[],"limitations":["Solo páginas y noticias indexadas; no es acceso exhaustivo a redes sociales.","Verificar cada resultado antes de tratarlo como hecho.","Un evento publicado no confirma que Ocarina pueda venderle un servicio."]}
     for q in CFG["public_web"]["queries"]:
         url="https://news.google.com/rss/search?"+urllib.parse.urlencode({"q":q+" after:"+cutoff.strftime("%Y-%m-%d"),"hl":"es-419","gl":"AR","ceid":"AR:es-419"})
@@ -114,7 +114,7 @@ def decision_engine(market,web):
     usable=[q for q in queries if q.get("status")=="ok" and str(q.get("purpose","")).startswith("benchmark") and q.get("prices",{}).get("sample_size",0)>=5]
     prices_available=bool(usable)
     commercial_signals=[x for x in web.get("items",[]) if "comercial" in x.get("categories",[]) and "ubicación no confirmada" not in x.get("territory_hint","") and is_recent(x,45)]
-    event_signals=[dict(x,event_date_status="fecha futura y necesidad audiovisual pendientes de confirmar") for x in web.get("items",[]) if "evento" in x.get("categories",[]) and "ubicación no confirmada" not in x.get("territory_hint","") and is_recent(x,21)]
+    event_mentions=[x for x in web.get("items",[]) if "evento" in x.get("categories",[]) and is_recent(x,21)]\n    event_signals=[]
     story_signals=[x for x in web.get("items",[]) if "historia" in x.get("categories",[]) and "ubicación no confirmada" not in x.get("territory_hint","") and is_recent(x,60)]
     if not prices_available:
         investment={"verdict":"NO INVERTIR TODAVÍA","confidence":"baja","reason":"No hay una muestra de precios suficientemente sólida y verificable. Además, el radar todavía no acredita demanda pagadora ni recuperación de la inversión.","next_step":"No comprar equipo por impulso. Conseguir 2-3 pedidos o compromisos comerciales concretos, cotizar el alquiler/tercerización y calcular cuántos trabajos pagan el equipo."}
@@ -122,7 +122,7 @@ def decision_engine(market,web):
         investment={"verdict":"EVALUAR, NO AUTORIZAR COMPRA","confidence":"media-baja","reason":"Hay referencias de precios publicados, pero no prueban ventas, demanda local ni retorno. Se necesita validar equivalencia técnica y comprador.","next_step":"Comparar tres alternativas equivalentes, pedir cotización local y estimar recuperación con trabajos confirmados antes de comprar."}
     return {
         "investment":investment,
-        "events":{"count":len(event_signals),"signals":event_signals[:10],"rule":"Un indicio de evento solo pasa a oportunidad comercial cuando se confirman fecha futura, organizador, necesidad audiovisual y canal de contacto público."},
+        "events":{"count":len(event_signals),"signals":event_signals,"mentions_requiring_review":len(event_mentions),"rule":"Los resultados RSS que mencionan eventos no se publican como agenda confirmada. Solo entran al panel de eventos cuando se verifica fecha futura, localidad, fuente del organizador y canal de contacto."},
         "commercial_needs":{"count":len(commercial_signals),"signals":commercial_signals[:10],"rule":"No inferir presupuesto ni intención de compra a partir de una noticia."},
         "stories":{"count":len(story_signals),"signals":story_signals[:10],"rule":"Priorizar historias con valor territorial, protagonista accesible, permiso y posibilidad de producir una pieza reutilizable."},
         "operating_rule":"Máximo cinco prioridades activas. La recomendación debe incluir evidencia, fecha, costo/tiempo, ingreso potencial verificable y siguiente paso."

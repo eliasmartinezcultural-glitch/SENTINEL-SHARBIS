@@ -36,14 +36,14 @@ async function loadData(){
   render("market-prices",queries.filter(x=>x.status==="ok").map(x=>[x.query,x.count,money(x.prices?.median),x.prices?.sample_size||0]),4,"Todavía no hay precios consultados. Ejecutar el radar local.");
   const publicItems=list(market.public_web,"items");
   const newsEl=document.getElementById("public-signals");
-  if(newsEl)newsEl.innerHTML=publicItems.slice(0,12).map(x=>'<article class="signal-card"><span>'+safe(x.publisher||"Fuente web pública")+'</span><h3>'+safe(x.title)+'</h3><small>'+safe(x.published||"Fecha no informada")+'</small><a href="'+safe(x.url)+'" target="_blank" rel="noopener noreferrer">Abrir fuente ↗</a></article>').join("")||'<p class="empty">No hay señales web registradas. Ejecutar el primer barrido.</p>';
+  if(newsEl)newsEl.innerHTML=publicItems.slice(0,12).map(x=>'<article class="signal-card"><span>'+safe(x.publisher||"Fuente web pública")+'</span><h3>'+safe(x.title)+'</h3><small>'+safe(x.published||x.due_date||"Fecha no informada")+'</small><a href="'+safe(x.url||x.source_url)+'" target="_blank" rel="noopener noreferrer">Abrir fuente ↗</a></article>').join("")||'<p class="empty">No hay señales web registradas. Ejecutar el primer barrido.</p>';
   const decisions=market.decisions||{};
   const investment=decisions.investment||{};
   const verdict=document.getElementById("investment-verdict");
   if(verdict)verdict.innerHTML='<strong>'+safe(investment.verdict||"SIN EVALUACIÓN")+'</strong><p>'+safe(investment.reason||"Esperando datos.")+'</p><small>'+safe(investment.next_step||"")+'</small>';
   const renderSignals=(id,items,empty)=>{
    const el=document.getElementById(id);if(!el)return;
-   el.innerHTML=items.slice(0,8).map(x=>'<article class="signal-card"><span>'+safe(x.publisher||x.territory_hint||"Señal pública")+'</span><h3>'+safe(x.title)+'</h3><small>'+safe(x.published||"Fecha no informada")+'</small><a href="'+safe(x.url)+'" target="_blank" rel="noopener noreferrer">Ver publicación ↗</a></article>').join("")||'<p class="empty">'+empty+'</p>';
+   el.innerHTML=items.slice(0,8).map(x=>'<article class="signal-card"><span>'+safe(x.publisher||x.territory_hint||x.type||"Señal pública")+'</span><h3>'+safe(x.title)+'</h3><small>'+safe(x.published||"Fecha no informada")+'</small><a href="'+safe(x.url)+'" target="_blank" rel="noopener noreferrer">Ver publicación ↗</a></article>').join("")||'<p class="empty">'+empty+'</p>';
   };
   renderSignals("event-signals",decisions.events?.signals||[],"No hay indicios de eventos en esta muestra. Revisar agendas oficiales y repetir el radar.");
   renderSignals("commercial-signals",decisions.commercial_needs?.signals||[],"No hay necesidades comerciales detectadas en esta muestra.");

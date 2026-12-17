@@ -45,7 +45,8 @@ async function loadData(){
    const el=document.getElementById(id);if(!el)return;
    el.innerHTML=items.slice(0,8).map(x=>'<article class="signal-card"><span>'+safe(x.publisher||x.territory_hint||x.type||"Señal pública")+'</span><h3>'+safe(x.title)+'</h3><small>'+safe(x.published||x.due_date||"Fecha no informada")+'</small><a href="'+safe(x.url||x.source_url)+'" target="_blank" rel="noopener noreferrer">Ver publicación ↗</a></article>').join("")||'<p class="empty">'+empty+'</p>';
   };
-  const localNow=new Date();const localToday=new Date(localNow.getTime()-localNow.getTimezoneOffset()*60000).toISOString().slice(0,10);\n  const upcomingAgenda=agenda.filter(x=>(x.type?.includes("evento")||x.type?.includes("ciclo"))&&x.due_date&&x.due_date>=localToday).map(x=>({...x,publisher:"Agenda registrada · "+x.status}));
+  const localNow=new Date();const localToday=new Date(localNow.getTime()-localNow.getTimezoneOffset()*60000).toISOString().slice(0,10);
+  const upcomingAgenda=agenda.filter(x=>(x.type?.includes("evento")||x.type?.includes("ciclo"))&&x.due_date&&x.due_date>=localToday).map(x=>({...x,publisher:"Agenda registrada · "+x.status}));
   renderSignals("event-signals",[...upcomingAgenda,...(marketDecisions.events?.signals||[])],"No hay indicios de eventos en esta muestra. Revisar agendas oficiales y repetir el radar.");
   renderSignals("commercial-signals",marketDecisions.commercial_needs?.signals||[],"No hay necesidades comerciales detectadas en esta muestra.");
   renderSignals("story-signals",marketDecisions.stories?.signals||[],"No hay historias sugeridas en esta muestra.");

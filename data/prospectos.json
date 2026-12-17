@@ -1,0 +1,16 @@
+{
+  "schema_version": "1.0.0",
+  "last_reviewed": null,
+  "prospects": [],
+  "fields": [
+    "organization",
+    "sector",
+    "territory",
+    "potential_need",
+    "public_contact_source",
+    "relationship_stage",
+    "next_action",
+    "owner_role",
+    "last_verified"
+  ]
+}

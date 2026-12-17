@@ -20,7 +20,7 @@ jobs:
     steps:
       - name: Descargar repositorio
         uses: actions/checkout@v4
-      - name: Validar JSON y estructura
+      - name: Validar y preparar sitio público
         run: |
           python - <<'PY'
           import json
@@ -32,12 +32,21 @@ jobs:
           missing = [p for p in required if not Path(p).is_file()]
           if missing:
               raise SystemExit("Faltan archivos: " + ", ".join(missing))
-          print("Estructura válida.")
+          site = Path("_site")
+          site.mkdir(exist_ok=True)
+          (site / "assets").mkdir(exist_ok=True)
+          (site / "data").mkdir(exist_ok=True)
+          (site / "index.html").write_text(Path("index.html").read_text(encoding="utf-8"), encoding="utf-8")
+          for name in ["app.js", "styles.css"]:
+              (site / "assets" / name).write_text(Path("assets" / Path(name)).read_text(encoding="utf-8"), encoding="utf-8")
+          for path in Path("data").glob("*.json"):
+              (site / "data" / path.name).write_text(path.read_text(encoding="utf-8"), encoding="utf-8")
+          print("Sitio preparado: solo panel, recursos y datos públicos.")
           PY
-      - name: Preparar sitio
+      - name: Cargar artefacto de Pages
         uses: actions/upload-pages-artifact@v3
         with:
-          path: .
+          path: _site
   deploy:
     environment:
       name: github-pages

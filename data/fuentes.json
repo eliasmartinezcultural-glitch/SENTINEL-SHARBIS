@@ -111,6 +111,36 @@
       "territory": "Neuquén y Alto Valle",
       "frequency": "anual",
       "trust": "publicación sectorial con datos SENASA"
+    },
+    {
+      "id": "mercadolibre-api",
+      "name": "Mercado Libre - API de ítems y búsquedas",
+      "category": "precios y oferta publicada",
+      "url": "https://developers.mercadolibre.com.ar/api-docs/items-y-busquedas",
+      "territory": "Argentina; ubicación por publicación cuando esté disponible",
+      "frequency": "barrido diario automatizado",
+      "trust": "documentación oficial de plataforma",
+      "note": "Precios de publicación, no ventas efectivas."
+    },
+    {
+      "id": "google-news-rss",
+      "name": "Google News RSS - búsquedas territoriales",
+      "category": "actividad pública indexada",
+      "url": "https://news.google.com/",
+      "territory": "San Patricio del Chañar y localidades de expansión",
+      "frequency": "barrido diario automatizado",
+      "trust": "índice de noticias públicas",
+      "note": "No es un buscador exhaustivo de redes sociales."
+    },
+    {
+      "id": "meta-content-library",
+      "name": "Meta Content Library - documentación",
+      "category": "contenido público en Meta",
+      "url": "https://developers.facebook.com/documentation/meta-content-library/content-library-api/overview",
+      "territory": "Cobertura geográfica según elegibilidad",
+      "frequency": "consulta manual",
+      "trust": "documentación oficial Meta",
+      "note": "Acceso restringido a investigación y limitaciones de descarga; no usar como scraper comercial."
     }
   ]
 }

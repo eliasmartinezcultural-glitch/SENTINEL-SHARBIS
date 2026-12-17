@@ -1,0 +1,66 @@
+name: Registrar oportunidad
+description: Registrar una convocatoria, contratación, necesidad comercial o financiamiento para Ocarina.
+title: "[OPORTUNIDAD] "
+labels: ["oportunidad", "por-verificar"]
+body:
+  - type: markdown
+    attributes:
+      value: "Registrar solo información pública. No incluir claves, datos sensibles ni información privada de terceros."
+  - type: input
+    id: nombre
+    attributes:
+      label: Nombre de la oportunidad
+      placeholder: Convocatoria, compra, necesidad o programa
+    validations:
+      required: true
+  - type: dropdown
+    id: tipo
+    attributes:
+      label: Tipo
+      options:
+        - Cliente / contratación
+        - Convocatoria / financiamiento
+        - Alianza / cooperación
+        - Concurso / premio
+        - Inversión / desarrollo territorial
+        - Otra
+    validations:
+      required: true
+  - type: input
+    id: fuente
+    attributes:
+      label: URL de fuente primaria
+      placeholder: https://...
+    validations:
+      required: true
+  - type: input
+    id: fecha
+    attributes:
+      label: Fecha de publicación o consulta
+      placeholder: AAAA-MM-DD
+    validations:
+      required: true
+  - type: input
+    id: vencimiento
+    attributes:
+      label: Fecha límite
+      placeholder: AAAA-MM-DD o "Sin fecha publicada"
+  - type: textarea
+    id: requisitos
+    attributes:
+      label: Requisitos y elegibilidad
+      description: Separar lo confirmado de lo que falta verificar.
+    validations:
+      required: true
+  - type: textarea
+    id: encaje
+    attributes:
+      label: ¿Por qué puede servirle a Ocarina?
+    validations:
+      required: true
+  - type: textarea
+    id: proximo-paso
+    attributes:
+      label: Próximo paso propuesto
+    validations:
+      required: true

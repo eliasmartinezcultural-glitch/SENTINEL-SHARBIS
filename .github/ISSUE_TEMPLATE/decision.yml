@@ -1,0 +1,46 @@
+name: Preparar decisión del fundador
+description: Documentar una decisión estratégica o económica que requiere aprobación.
+title: "[DECISIÓN] "
+labels: ["decision", "requiere-aprobacion"]
+body:
+  - type: input
+    id: decision
+    attributes:
+      label: Decisión a tomar
+    validations:
+      required: true
+  - type: textarea
+    id: contexto
+    attributes:
+      label: Contexto y evidencia disponible
+    validations:
+      required: true
+  - type: textarea
+    id: opciones
+    attributes:
+      label: Opciones consideradas
+    validations:
+      required: true
+  - type: textarea
+    id: impacto
+    attributes:
+      label: Impacto económico, estratégico, reputacional y de tiempo
+    validations:
+      required: true
+  - type: textarea
+    id: recomendacion
+    attributes:
+      label: Recomendación y riesgos
+    validations:
+      required: true
+  - type: dropdown
+    id: estado
+    attributes:
+      label: Estado
+      options:
+        - Pendiente de revisión
+        - Aprobada
+        - Rechazada
+        - Postergada
+    validations:
+      required: true

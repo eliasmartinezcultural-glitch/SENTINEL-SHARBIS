@@ -281,6 +281,16 @@
       "frequency": "según agenda y temporada",
       "trust": "fuente primaria de la organización",
       "note": "Información institucional de bodega, turismo, visitas y restaurante. La necesidad de contratación audiovisual se debe consultar."
+    },
+    {
+      "id": "enerc-patagonia-norte",
+      "name": "ENERC Patagonia Norte",
+      "category": "formación y comunidad audiovisual regional",
+      "url": "https://www.enerc.gob.ar/",
+      "territory": "Neuquén y Alto Valle",
+      "frequency": "según calendario académico y actividades",
+      "trust": "institución pública de formación audiovisual",
+      "note": "Fuente para detectar egresos, actividades, muestras y potenciales colaboraciones; verificar contactos y disponibilidad en canales oficiales."
     }
   ]
 }

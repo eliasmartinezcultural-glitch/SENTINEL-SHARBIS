@@ -36,3 +36,17 @@ El recolector consulta búsquedas de Mercado Libre y Google News RSS, guarda mue
 
 ## Resultado esperado
 Detectar: productos con precios en movimiento, oportunidades para comprar equipo a buen valor, comercios que necesitan contenido, eventos sin registro profesional, servicios con demanda visible, emprendimientos nuevos y necesidades sociales que merezcan documentación audiovisual.
+
+
+## Acceso a Mercado Libre
+La primera prueba automática respondió HTTP 403 sin autorización. La integración necesita completar el flujo OAuth oficial:
+1. Crear una aplicación en https://developers.mercadolibre.com.ar/devcenter.
+2. Configurar URI de redirección HTTPS y solicitar permiso de lectura/offline_access.
+3. Autorizar la aplicación con la cuenta titular.
+4. Guardar credenciales exclusivamente en GitHub Actions Secrets; nunca en JSON ni en el código.
+
+**Importante:** el access token expira aproximadamente a las seis horas. El refresh token es de un solo uso y Mercado Libre entrega uno nuevo en cada renovación. Por eso, un token fijo en el secreto MELI_ACCESS_TOKEN no basta para una automatización diaria permanente. La renovación automática requiere un mecanismo seguro que actualice el secreto rotativo; no reutilizar un refresh token viejo ni publicarlo en Issues o commits.
+
+Documentación oficial:
+- https://developers.mercadolibre.com.ar/es_ar/publica-productos/autenticacion-y-autorizacion
+- https://developers.mercadolibre.com.ar/es_ar/gestion-de-identidades-y-accesos-oauth-y-tokens

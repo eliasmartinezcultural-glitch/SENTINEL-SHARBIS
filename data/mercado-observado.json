@@ -1,17 +1,164 @@
 {
-  "schema_version": "1.0.0",
-  "generated_at": null,
+  "schema_version": "1.1.0",
+  "generated_at": "2026-12-17T18:15:00Z",
   "territory": "San Patricio del Chañar, Neuquén, Argentina",
+  "expansion_territories": [
+    "Añelo",
+    "Centenario",
+    "Vista Alegre",
+    "Neuquén"
+  ],
   "marketplace": {
-    "status": "sin_ejecucion",
-    "queries": []
+    "source": "Mercado Libre API",
+    "observed_at": "2026-12-17T18:14:29Z",
+    "status": "sin_datos",
+    "queries": [
+      {
+        "id": "q1",
+        "query": "micrófono inalámbrico corbatero",
+        "purpose": "benchmark de audio",
+        "count": 0,
+        "prices": {},
+        "items": [],
+        "status": "http_error",
+        "http_status": 403,
+        "message": "Mercado Libre bloqueó la consulta sin autorización OAuth válida."
+      },
+      {
+        "id": "q2",
+        "query": "luz led video fotografía",
+        "purpose": "benchmark de iluminación",
+        "count": 0,
+        "prices": {},
+        "items": [],
+        "status": "http_error",
+        "http_status": 403,
+        "message": "Mercado Libre bloqueó la consulta sin autorización OAuth válida."
+      },
+      {
+        "id": "q3",
+        "query": "trípode video cámara",
+        "purpose": "benchmark de soporte",
+        "count": 0,
+        "prices": {},
+        "items": [],
+        "status": "http_error",
+        "http_status": 403,
+        "message": "Mercado Libre bloqueó la consulta sin autorización OAuth válida."
+      },
+      {
+        "id": "q4",
+        "query": "cámara mirrorless video",
+        "purpose": "benchmark de cámaras",
+        "count": 0,
+        "prices": {},
+        "items": [],
+        "status": "http_error",
+        "http_status": 403,
+        "message": "Mercado Libre bloqueó la consulta sin autorización OAuth válida."
+      },
+      {
+        "id": "q5",
+        "query": "grabador audio portátil",
+        "purpose": "benchmark de grabación",
+        "count": 0,
+        "prices": {},
+        "items": [],
+        "status": "http_error",
+        "http_status": 403,
+        "message": "Mercado Libre bloqueó la consulta sin autorización OAuth válida."
+      },
+      {
+        "id": "q6",
+        "query": "disco SSD 1TB",
+        "purpose": "benchmark de almacenamiento",
+        "count": 0,
+        "prices": {},
+        "items": [],
+        "status": "http_error",
+        "http_status": 403,
+        "message": "Mercado Libre bloqueó la consulta sin autorización OAuth válida."
+      },
+      {
+        "id": "q7",
+        "query": "fotografía eventos Neuquén servicio",
+        "purpose": "oferta de servicios, revisar relevancia",
+        "count": 0,
+        "prices": {},
+        "items": [],
+        "status": "http_error",
+        "http_status": 403,
+        "message": "Mercado Libre bloqueó la consulta sin autorización OAuth válida."
+      },
+      {
+        "id": "q8",
+        "query": "filmación eventos Neuquén servicio",
+        "purpose": "oferta de servicios, revisar relevancia",
+        "count": 0,
+        "prices": {},
+        "items": [],
+        "status": "http_error",
+        "http_status": 403,
+        "message": "Mercado Libre bloqueó la consulta sin autorización OAuth válida."
+      },
+      {
+        "id": "q9",
+        "query": "video drone Neuquén servicio",
+        "purpose": "oferta de servicios, revisar relevancia",
+        "count": 0,
+        "prices": {},
+        "items": [],
+        "status": "http_error",
+        "http_status": 403,
+        "message": "Mercado Libre bloqueó la consulta sin autorización OAuth válida."
+      }
+    ],
+    "limitations": [
+      "No se obtuvieron precios: las nueve consultas devolvieron HTTP 403.",
+      "No recomendar compras ni comparar precios sin datos de mercado válidos.",
+      "Precio publicado no equivale a venta; búsqueda textual no prueba ubicación local."
+    ]
   },
   "public_web": {
-    "status": "sin_ejecucion",
-    "items": []
+    "source": "Google News RSS",
+    "observed_at": "2026-12-17T18:14:29Z",
+    "status": "revisión editorial aplicada",
+    "lookback_days": 120,
+    "excluded_by_editorial_policy": 7,
+    "items": [],
+    "limitations": [
+      "El barrido detectó resultados, pero una parte no acreditó ubicación explícita o vigencia de evento.",
+      "Los resultados con territorio ambiguo se excluyen del panel de oportunidades locales.",
+      "Google News no reemplaza la revisión de agendas oficiales ni redes públicas."
+    ]
   },
   "social_networks": {
-    "status": "requiere_captura_de_URLs_publicas"
+    "status": "requiere_captura_de_URLs_publicas",
+    "message": "No se automatiza el acceso a Facebook/Instagram; registrar enlaces públicos para revisión."
   },
-  "interpretation": "Informe inicial vacío. Ejecutar el radar para obtener primeras muestras."
+  "decisions": {
+    "investment": {
+      "verdict": "NO INVERTIR TODAVÍA",
+      "confidence": "baja",
+      "reason": "No hay precios comparables verificables porque Mercado Libre devolvió HTTP 403 en las nueve consultas. Tampoco hay demanda pagadora confirmada ni cálculo de recuperación.",
+      "next_step": "Conservar caja. Priorizar conseguir 2-3 pedidos concretos, cotizar alquiler/tercerización y calcular el margen por trabajo antes de comprar equipo."
+    },
+    "events": {
+      "count": 0,
+      "signals": [],
+      "rule": "Los eventos cargados manualmente en data/agenda.json tienen fuente y fecha. Los resultados de noticias solo se mostrarán como oportunidad local cuando la ubicación esté explícita y se verifique que la fecha sea futura."
+    },
+    "commercial_needs": {
+      "count": 0,
+      "signals": [],
+      "rule": "No inferir presupuesto ni intención de compra a partir de una noticia."
+    },
+    "stories": {
+      "count": 0,
+      "signals": [],
+      "rule": "Solo proponer historias locales cuando el vínculo territorial y el protagonista puedan verificarse."
+    },
+    "operating_rule": "Máximo cinco prioridades activas. La recomendación debe incluir evidencia, fecha, costo/tiempo, ingreso potencial verificable y siguiente paso."
+  },
+  "interpretation": "Reporte revisado manualmente después del barrido. La ausencia de señales verificadas no significa ausencia de actividad; significa que no se deben convertir resultados ambiguos en oportunidades."
 }

@@ -1,23 +1,104 @@
 {
   "system_name": "OCARINA | Sistema Estratégico",
-  "version": "1.0.0",
+  "version": "1.1.0",
+  "founded": "2024-08",
   "owner": "Elías Martínez",
   "primary_organization": "Ocarina Producciones",
   "strategic_center": "Ocarina Producciones",
-  "mission": "Construir independencia profesional y económica mediante clientes, ingresos recurrentes, alianzas y proyectos sostenibles.",
+  "mission": "Construir independencia profesional y económica mediante producción audiovisual de calidad, clientes recurrentes, alianzas y proyectos sostenibles.",
   "territory": {
     "base": "San Patricio del Chañar, Neuquén, Argentina",
-    "priority_regions": ["San Patricio del Chañar", "Añelo", "Centenario", "Vista Alegre", "Neuquén"],
-    "expansion_rule": "Ampliar territorio solo cuando exista oportunidad comercial o estratégica verificable."
+    "priority_regions": [
+      "San Patricio del Chañar",
+      "Añelo",
+      "Centenario",
+      "Vista Alegre",
+      "Neuquén",
+      "otras localidades de Neuquén y Patagonia cuando exista oportunidad concreta"
+    ],
+    "expansion_rule": "Expandir solo con comprador, aliado, convocatoria o valor documental identificable; no dispersar recursos por cercanía geográfica."
+  },
+  "identity": {
+    "motto": "Historias, personas y territorio",
+    "born": "Agosto de 2024",
+    "editorial_core": [
+      "cultura",
+      "turismo",
+      "historia",
+      "territorio",
+      "personas",
+      "naturaleza"
+    ],
+    "expanded_editorial_fields": [
+      "vida social y comunitaria",
+      "educación",
+      "deportes",
+      "producción rural y agroindustria",
+      "gastronomía",
+      "comercio y emprendimientos",
+      "ciencia y tecnología",
+      "oficios y trabajo",
+      "ambiente",
+      "patrimonio",
+      "eventos y actividades públicas",
+      "servicios e iniciativas comunitarias"
+    ],
+    "commercial_fields": [
+      "producción audiovisual contratada",
+      "cobertura de eventos culturales sociales deportivos y empresariales",
+      "videos institucionales y corporativos",
+      "contenido turístico y gastronómico",
+      "fotografía y video de productos",
+      "registro de procesos y proyectos",
+      "contenidos para redes",
+      "documentación audiovisual",
+      "comunicación y piezas digitales"
+    ]
+  },
+  "editorial_policy": {
+    "excluded": [
+      "cobertura política partidaria",
+      "cobertura policial y crónica de delitos"
+    ],
+    "principles": [
+      "independencia editorial",
+      "pluralidad de voces",
+      "respeto y consentimiento",
+      "verificación de hechos",
+      "contexto territorial",
+      "no convertir contenido contratado en propaganda partidaria"
+    ],
+    "commercial_boundary": "Los trabajos institucionales y empresariales se evalúan por contrato, alcance, transparencia y coherencia; no implican adhesión política ni editorial."
   },
   "positioning": {
-    "motto": "Historias, personas y territorio",
-    "focus": ["cultura", "historia", "territorio", "turismo", "producción audiovisual", "comunicación"],
-    "principles": ["independencia", "calidad", "identidad regional", "pluralidad de voces", "sostenibilidad"]
+    "focus": [
+      "cultura",
+      "historia",
+      "territorio",
+      "turismo",
+      "producción audiovisual",
+      "comunicación"
+    ],
+    "principles": [
+      "independencia",
+      "calidad",
+      "identidad regional",
+      "pluralidad de voces",
+      "sostenibilidad",
+      "archivo documental"
+    ]
   },
   "founder_authority": {
     "final_decision_maker": "Elías Martínez",
-    "approval_required_for": ["gastos", "contratos", "envío de propuestas", "contacto externo en nombre de Ocarina", "publicaciones institucionales", "acuerdos", "compromisos legales"]
+    "approval_required_for": [
+      "gastos",
+      "contratos",
+      "envío de propuestas",
+      "contacto externo en nombre de Ocarina",
+      "publicaciones institucionales",
+      "acuerdos",
+      "compromisos legales"
+    ]
   },
   "excluded_from_strategy": [
     "empleo del fundador en radio",
@@ -30,12 +111,14 @@
     "construir alianzas",
     "detectar financiamiento pertinente",
     "desarrollar proyectos rentables",
-    "fortalecer portfolio y reputación"
+    "fortalecer portfolio y reputación",
+    "construir archivo audiovisual territorial"
   ],
   "operating_limits": {
     "max_active_priorities": 5,
     "no_fabricated_data": true,
     "no_external_commitments_without_approval": true,
-    "evidence_required_for_actionable_opportunity": true
+    "evidence_required_for_actionable_opportunity": true,
+    "distinguish_editorial_from_paid_work": true
   }
 }

@@ -1,0 +1,24 @@
+name: Monitor de fuentes públicas
+
+on:
+  schedule:
+    - cron: "17 11 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  check-sources:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Descargar repositorio
+        uses: actions/checkout@v4
+      - name: Revisar disponibilidad técnica
+        run: python tools/check_sources.py
+      - name: Guardar informe de disponibilidad
+        uses: actions/upload-artifact@v4
+        with:
+          name: ocarina-source-health
+          path: source-health.json
+          retention-days: 30

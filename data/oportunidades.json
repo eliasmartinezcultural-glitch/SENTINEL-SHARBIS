@@ -1,5 +1,20 @@
 {
   "schema_version": "1.0.0",
   "last_reviewed": null,
-  "opportunities": []
+  "opportunities": [
+    {
+      "id": "neuquen-festivales-independientes-2027",
+      "title": "Programa de apoyo a festivales y encuentros culturales independientes 2027",
+      "territory": "Neuquén provincial",
+      "status": "indicio a verificar",
+      "priority": "P2",
+      "deadline": "2027-01-10",
+      "type": "financiamiento cultural",
+      "source_url": "https://www.neuqueninforma.gob.ar/amp/noticias/2026/12/08/268412-aportes-de-hasta-10-millones-de-pesos-para-eventos-artisticos-y-culturales-de-gestion-independiente",
+      "evidence": "Anuncio oficial publicado el 08/12/2026: convocatoria abierta hasta el 10/01/2027; hasta 14 proyectos seleccionados; aportes de hasta ARS 10.000.000 y hasta 60% del costo total. Incluye cine y audiovisuales.",
+      "next_action": "Obtener bases vigentes y confirmar requisitos de personería, antigüedad, territorio y quién puede postular. Evaluar una alianza con una organización cultural elegible o una contratación audiovisual como proveedor. No preparar ni comprometer una postulación hasta verificar condiciones.",
+      "risk": "Ocarina no debe asumir elegibilidad. El anuncio menciona colectivos, gestores culturales y organizaciones sin fines de lucro; las bases completas actuales deben confirmarse.",
+      "confidence": "media: anuncio oficial; requisitos completos pendientes"
+    }
+  ]
 }

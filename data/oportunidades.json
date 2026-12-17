@@ -43,6 +43,20 @@
       "next_action": "Reunir CV audiovisual, portfolio con enlaces públicos, fotografía y presentación de hasta 500 caracteres. Declarar solo roles efectivamente realizados y completar el registro si se cumple el requisito.",
       "risk": "La inscripción no garantiza contratos, financiamiento ni selección. No declarar roles sin respaldo.",
       "confidence": "alta para requisitos publicados; elegibilidad individual pendiente"
+    },
+    {
+      "id": "enerc-23-nuevos-realizadores-alto-valle",
+      "title": "Primera camada de 23 realizadores cinematográficos del Alto Valle: una historia sobre el futuro audiovisual regional",
+      "territory": "Neuquén y Alto Valle de Río Negro",
+      "status": "idea editorial a validar; sin financiación ni protagonistas confirmados",
+      "priority": "P2",
+      "deadline": null,
+      "type": "historia documental / networking sectorial",
+      "source_url": "https://www.neuqueninforma.gob.ar/noticias/2026/12/16/269020-egresaron-23-nuevos-realizadores-cinematograficos",
+      "evidence": "Publicación oficial del 16/12/2026 informa el egreso de 23 realizadores de ENERC Patagonia Norte, primera camada de la región de la Confluencia. El artículo menciona formación documental y de ficción, y trabajo en chacras del Alto Valle.",
+      "next_action": "Consultar a ENERC Patagonia Norte o ENCINE si es posible entrevistar a dos egresados y una autoridad académica. Construir el relato alrededor de cómo se cuentan historias del valle y qué oportunidades laborales existen; pedir consentimiento y no asumir participación.",
+      "risk": "La noticia no garantiza acceso a egresados ni presupuesto. Producir solo si se justifica como pieza de portfolio con costos controlados o se consigue financiación/contratación.",
+      "confidence": "alta para el egreso; propuesta editorial pendiente de acceso y protagonistas"
     }
   ]
 }

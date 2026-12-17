@@ -1,0 +1,80 @@
+{
+  "schema_version": "1.0.0",
+  "base_territory": "San Patricio del Chañar, Neuquén, Argentina",
+  "expansion_territories": [
+    "Añelo",
+    "Centenario",
+    "Vista Alegre",
+    "Neuquén"
+  ],
+  "mercadolibre": {
+    "site_id": "MLA",
+    "limit": 25,
+    "max_items_per_query": 12,
+    "queries": [
+      {
+        "id": "q1",
+        "query": "micrófono inalámbrico corbatero",
+        "purpose": "benchmark de audio"
+      },
+      {
+        "id": "q2",
+        "query": "luz led video fotografía",
+        "purpose": "benchmark de iluminación"
+      },
+      {
+        "id": "q3",
+        "query": "trípode video cámara",
+        "purpose": "benchmark de soporte"
+      },
+      {
+        "id": "q4",
+        "query": "cámara mirrorless video",
+        "purpose": "benchmark de cámaras"
+      },
+      {
+        "id": "q5",
+        "query": "grabador audio portátil",
+        "purpose": "benchmark de grabación"
+      },
+      {
+        "id": "q6",
+        "query": "disco SSD 1TB",
+        "purpose": "benchmark de almacenamiento"
+      },
+      {
+        "id": "q7",
+        "query": "fotografía eventos Neuquén servicio",
+        "purpose": "oferta de servicios, revisar relevancia"
+      },
+      {
+        "id": "q8",
+        "query": "filmación eventos Neuquén servicio",
+        "purpose": "oferta de servicios, revisar relevancia"
+      },
+      {
+        "id": "q9",
+        "query": "video drone Neuquén servicio",
+        "purpose": "oferta de servicios, revisar relevancia"
+      }
+    ],
+    "geolocation": "No inferir ubicación local por búsqueda textual. Agregar filtro geográfico solo después de validar coordenadas y soporte de categoría.",
+    "interpretation": "Precios publicados, no ventas cerradas; comparar solo artículos equivalentes."
+  },
+  "public_web": {
+    "method": "Google News RSS: noticias y páginas indexadas, no búsqueda exhaustiva de redes sociales.",
+    "queries": [
+      "\"San Patricio del Chañar\" (emprendimiento OR feria OR evento OR turismo OR comercio OR producción)",
+      "\"San Patricio del Chañar\" (busca OR vendo OR alquiler OR servicio OR trabajo)",
+      "\"Añelo\" (emprendimiento OR comercio OR evento OR servicio OR turismo)",
+      "\"Centenario Neuquén\" (emprendimiento OR feria OR evento OR comercio)",
+      "\"Vista Alegre Neuquén\" (producción OR emprendimiento OR feria OR turismo)"
+    ]
+  },
+  "social_networks": {
+    "policy": "No acceder a grupos privados, iniciar sesión, eludir controles ni extraer datos personales.",
+    "method": "Registrar URL de publicación pública mediante formulario y revisar contenido.",
+    "meta_note": "Meta Content Library es una herramienta de investigación con acceso y restricciones; no es un recolector comercial de libre descarga."
+  },
+  "refresh": "Diario y manual"
+}

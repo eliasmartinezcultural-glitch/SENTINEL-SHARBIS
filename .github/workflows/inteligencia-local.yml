@@ -33,6 +33,7 @@ jobs:
             market-summary.md
           retention-days: 30
       - name: Proponer actualización para revisión
+        continue-on-error: true
         uses: peter-evans/create-pull-request@v7
         with:
           token: ${{ secrets.GITHUB_TOKEN }}

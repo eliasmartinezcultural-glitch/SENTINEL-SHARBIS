@@ -1,0 +1,69 @@
+{
+  "schema_version": "1.0.0",
+  "policy": "Registrar fuentes primarias y públicas. La verificación técnica de disponibilidad no confirma la vigencia de una convocatoria ni la exactitud de cada contenido.",
+  "sources": [
+    {
+      "id": "neuquen-estadistica",
+      "name": "Dirección Provincial de Estadística y Censos",
+      "category": "estadística",
+      "url": "https://www.estadisticaneuquen.gob.ar/",
+      "territory": "Neuquén",
+      "frequency": "según publicación",
+      "trust": "fuente oficial"
+    },
+    {
+      "id": "neuquen-gobierno",
+      "name": "Gobierno de la Provincia del Neuquén",
+      "category": "políticas públicas e inversiones",
+      "url": "https://www.neuquen.gov.ar/",
+      "territory": "Neuquén",
+      "frequency": "continua",
+      "trust": "fuente oficial"
+    },
+    {
+      "id": "boletin-neuquen",
+      "name": "Boletín Oficial de Neuquén",
+      "category": "normativa y actos administrativos",
+      "url": "https://boficial.neuquen.gov.ar/",
+      "territory": "Neuquén",
+      "frequency": "según publicación",
+      "trust": "fuente oficial"
+    },
+    {
+      "id": "indec",
+      "name": "INDEC",
+      "category": "estadística nacional",
+      "url": "https://www.indec.gob.ar/",
+      "territory": "Argentina",
+      "frequency": "según calendario",
+      "trust": "fuente oficial"
+    },
+    {
+      "id": "comprar",
+      "name": "COMPR.AR",
+      "category": "compras y contrataciones públicas",
+      "url": "https://comprar.gob.ar/",
+      "territory": "Argentina",
+      "frequency": "continua",
+      "trust": "plataforma oficial"
+    },
+    {
+      "id": "cfi",
+      "name": "Consejo Federal de Inversiones",
+      "category": "financiamiento y desarrollo",
+      "url": "https://cfi.org.ar/",
+      "territory": "Federal / provincias",
+      "frequency": "según convocatoria",
+      "trust": "organismo público"
+    },
+    {
+      "id": "argentina-cultura",
+      "name": "Cultura de la Nación",
+      "category": "programas culturales",
+      "url": "https://www.argentina.gob.ar/cultura",
+      "territory": "Argentina",
+      "frequency": "según convocatoria",
+      "trust": "fuente oficial"
+    }
+  ]
+}

@@ -30,9 +30,9 @@ jobs:
               print(f"OK: {path}")
           PY
       - name: Validar sintaxis Python
-        run: python -m py_compile tools/check_sources.py
+        run: python -m py_compile tools/check_sources.py tools/collect_market_signals.py
       - name: Verificar estructura
         run: |
-          for file in README.md docs/mandato.md docs/organigrama.md docs/metodologia-oportunidades.md docs/operacion-y-seguridad.md index.html assets/app.js assets/styles.css tools/check_sources.py; do
+          for file in README.md docs/mandato.md docs/organigrama.md docs/metodologia-oportunidades.md docs/operacion-y-seguridad.md index.html assets/app.js assets/styles.css tools/check_sources.py tools/collect_market_signals.py docs/inteligencia-local-y-mercado.md data/inteligencia-local-config.json data/mercado-observado.json data/redes-publicas.json .github/workflows/inteligencia-local.yml .github/ISSUE_TEMPLATE/senal-local.yml; do
             test -f "$file" || { echo "Falta $file"; exit 1; }
           done

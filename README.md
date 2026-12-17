@@ -11,7 +11,9 @@ La portada tiene accesos directos para clientes, oportunidades, decisiones y cat
 ## Inteligencia local
 El módulo **Pulso local** amplía las fuentes más allá de estadísticas e informes:
 - Mercado Libre API: referencias de precios publicados y oferta de equipamiento/servicios.
-- Google News RSS: noticias y páginas indexadas por búsquedas territoriales.
+- Google News RSS: noticias y páginas indexadas por búsquedas territoriales ampliadas a eventos, necesidades, servicios, comercio y temas documentales.
+- Fuentes municipales de San Patricio del Chañar, Añelo, Centenario y Neuquén; Cultura provincial, NeuquénTur y ENCINE.
+- Motor de decisión: recomendación explícita de inversión, señales de eventos, necesidades comerciales e historias posibles. Si faltan muestras comparables o demanda pagadora, recomienda no invertir todavía.
 - Facebook, Instagram y Marketplace: incorporación de publicaciones públicas mediante enlaces aportados y revisión.
 - Señales de comercios, eventos, emprendimientos, servicios, necesidades y cambios territoriales.
 
@@ -25,7 +27,7 @@ El recolector diario genera informes y propone cambios mediante Pull Request. Lo
 - Automatizaciones: .github/workflows/
 - Recolectores: tools/
 
-Documentación central: docs/mandato.md, docs/catalogo-servicios.md, docs/mapa-mercado-y-oportunidades.md, docs/manual-operativo-simple.md, docs/inteligencia-local-y-mercado.md.
+Criterios de inversión y oportunidades: docs/criterios-decision-inversion-eventos-historias.md.\n\nDocumentación central: docs/mandato.md, docs/catalogo-servicios.md, docs/mapa-mercado-y-oportunidades.md, docs/manual-operativo-simple.md, docs/inteligencia-local-y-mercado.md.
 
 ## Automatizaciones y límites
 Validación de JSON y Python, publicación con GitHub Pages, monitor técnico de fuentes y radar diario de mercado. La API de Mercado Libre puede requerir token; si es necesario, guardar MELI_ACCESS_TOKEN como secreto del repositorio. Nunca guardar tokens en archivos. Los ocho roles son funciones documentadas, no agentes autónomos con IA conectada. Ninguna propuesta, contrato, gasto, pago o publicación se ejecuta sin autorización del fundador.

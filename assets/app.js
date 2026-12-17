@@ -1,10 +1,10 @@
 async function loadData(){
- const files=["oportunidades","decisiones","prospectos","proyectos","agenda","fuentes"];
+ const files=["oportunidades","decisiones","prospectos","proyectos","agenda","fuentes","mercado-observado"];
  const data={};
  try{
   await Promise.all(files.map(async name=>{
    const response=await fetch("data/"+name+".json",{cache:"no-store"});
-   if(!response.ok) throw new Error("No se pudo leer data/"+name+".json");
+   if(!response.ok){if(name==="mercado-observado"){data[name]={marketplace:{queries:[]},public_web:{items:[]}};return;}throw new Error("No se pudo leer data/"+name+".json");}
    data[name]=await response.json();
   }));
   const list=(object,key)=>Array.isArray(object?.[key])?object[key]:[];
@@ -21,13 +21,22 @@ async function loadData(){
   const projects=list(data.proyectos,"projects");
   const agenda=list(data.agenda,"items");
   const sources=list(data.fuentes,"sources");
-  set("op-count",opportunities.length);set("decision-count",decisions.length);\n  const activePriorities=opportunities.filter(x=>["P1","P2"].includes(String(x.priority||"").toUpperCase())&&!["ganada","perdida","descartada","vencida"].includes(String(x.status||"").toLowerCase())).length;\n  set("priority-count",Math.min(activePriorities,5)+" / 5");
+  set("op-count",opportunities.length);set("decision-count",decisions.length);
+  const activePriorities=opportunities.filter(x=>["P1","P2"].includes(String(x.priority||"").toUpperCase())&&!["ganada","perdida","descartada","vencida"].includes(String(x.status||"").toLowerCase())).length;
+  set("priority-count",Math.min(activePriorities,5)+" / 5");
   set("prospect-count",prospects.length);set("project-count",projects.length);
   set("agenda-count",agenda.filter(x=>x.status!=="completed"&&x.status!=="closed").length);
   set("source-count",sources.length);
   render("opportunities",opportunities.map(x=>[x.title,x.territory,x.status,x.priority,x.deadline]),5,"Todavía no hay oportunidades verificadas registradas.");
   render("prospects",prospects.map(x=>[x.organization,x.sector,x.territory,x.relationship_stage,x.next_action]),5,"La cartera comienza vacía: no se inventan clientes ni contactos.");
   render("projects",projects.map(x=>[x.name,x.beneficiary_or_client,x.funding_or_revenue_model,x.status,x.next_decision]),5,"No hay proyectos cargados en la cartera ejecutiva.");
+  const market=data["mercado-observado"]||{};
+  const queries=list(market.marketplace,"queries");
+  const money=value=>value==null?"—":"$ "+Math.round(Number(value)).toLocaleString("es-AR");
+  render("market-prices",queries.filter(x=>x.status==="ok").map(x=>[x.query,x.count,money(x.prices?.median),x.prices?.sample_size||0]),4,"Todavía no hay precios consultados. Ejecutar el radar local.");
+  const publicItems=list(market.public_web,"items");
+  const newsEl=document.getElementById("public-signals");
+  if(newsEl)newsEl.innerHTML=publicItems.slice(0,12).map(x=>'<article class="signal-card"><span>'+safe(x.publisher||"Fuente web pública")+'</span><h3>'+safe(x.title)+'</h3><small>'+safe(x.published||"Fecha no informada")+'</small><a href="'+safe(x.url)+'" target="_blank" rel="noopener noreferrer">Abrir fuente ↗</a></article>').join("")||'<p class="empty">No hay señales web registradas. Ejecutar el primer barrido.</p>';
   const sourceEl=document.getElementById("sources");
   sourceEl.innerHTML=sources.map(s=>'<article class="source-card"><div class="source-type">'+safe(s.category)+'</div><h3>'+safe(s.name)+'</h3><p>'+safe(s.territory)+' · '+safe(s.frequency)+'</p><a href="'+safe(s.url)+'" target="_blank" rel="noopener noreferrer">Consultar fuente ↗</a></article>').join("");
  }catch(error){

@@ -1,0 +1,87 @@
+name: "Señal local pública"
+description: "Registrar una publicación, precio, necesidad, evento u oferta observada en una fuente pública."
+title: "[SEÑAL LOCAL]: "
+labels: ["inteligencia-local", "pendiente-de-verificacion"]
+body:
+  - type: input
+    id: url
+    attributes:
+      label: Enlace público original
+      placeholder: "https://..."
+    validations:
+      required: true
+  - type: dropdown
+    id: platform
+    attributes:
+      label: Plataforma
+      options:
+        - Facebook página pública
+        - Facebook Marketplace
+        - Instagram cuenta pública
+        - Mercado Libre
+        - Sitio web
+        - Medio local
+        - Otra fuente pública
+    validations:
+      required: true
+  - type: dropdown
+    id: territory
+    attributes:
+      label: Territorio
+      options:
+        - San Patricio del Chañar
+        - Añelo
+        - Centenario
+        - Vista Alegre
+        - Neuquén
+        - Otro
+    validations:
+      required: true
+  - type: dropdown
+    id: signal_type
+    attributes:
+      label: Tipo de señal
+      options:
+        - Precio publicado
+        - Producto o servicio ofrecido
+        - Necesidad o búsqueda
+        - Evento o actividad
+        - Nuevo emprendimiento o comercio
+        - Promoción comercial
+        - Obra o inversión
+        - Demanda comunitaria
+        - Oportunidad audiovisual para Ocarina
+        - Otro
+    validations:
+      required: true
+  - type: input
+    id: observed_date
+    attributes:
+      label: Fecha de publicación u observación
+      placeholder: "AAAA-MM-DD"
+    validations:
+      required: true
+  - type: textarea
+    id: summary
+    attributes:
+      label: ¿Qué observaste?
+      description: "Resume sin copiar datos personales. Incluye precio y moneda si corresponde."
+    validations:
+      required: true
+  - type: textarea
+    id: opportunity
+    attributes:
+      label: ¿Por qué podría importar a Ocarina?
+      description: "Necesidad de fotos, video, cobertura, contenido mensual, etc."
+    validations:
+      required: true
+  - type: dropdown
+    id: confidence
+    attributes:
+      label: Evidencia inicial
+      options:
+        - Solo indicio
+        - Publicación pública observada
+        - Confirmado con fuente adicional
+    validations:
+      required: true

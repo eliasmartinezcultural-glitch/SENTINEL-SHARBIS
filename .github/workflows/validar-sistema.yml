@@ -29,8 +29,9 @@ jobs:
                   json.load(f)
               print(f"OK: {path}")
           PY
-      - name: Validar sintaxis Python
-        run: python -m py_compile tools/check_sources.py tools/collect_market_signals.py
+      - name: Validar sintaxis Python y JavaScript
+        run: |
+          python -m py_compile tools/check_sources.py tools/collect_market_signals.py
           node --check assets/app.js
       - name: Verificar estructura
         run: |

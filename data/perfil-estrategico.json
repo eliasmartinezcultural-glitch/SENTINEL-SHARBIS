@@ -9,14 +9,13 @@
   "territory": {
     "base": "San Patricio del Chañar, Neuquén, Argentina",
     "priority_regions": [
-      "San Patricio del Chañar",
-      "Añelo",
-      "Centenario",
-      "Vista Alegre",
-      "Neuquén",
-      "otras localidades de Neuquén y Patagonia cuando exista oportunidad concreta"
+      "Círculo 0: San Patricio del Chañar y área rural inmediata",
+      "Círculo 1: radio geográfico de 0 a 10 km desde el centro de San Patricio del Chañar",
+      "Círculo 2: radio geográfico de 10 a 20 km; incluye referencias de Campo Grande",
+      "Círculo 3: radio geográfico de 20 a 30 km; incluye sectores de Barda del Medio y Contralmirante Cordero según coordenadas puntuales",
+      "Expansión regional fuera de 30 km solo cuando una oportunidad concreta justifique el desplazamiento"
     ],
-    "expansion_rule": "Expandir solo con comprador, aliado, convocatoria o valor documental identificable; no dispersar recursos por cercanía geográfica."
+    "expansion_rule": "Clasificar cada señal por coordenadas del evento/establecimiento cuando existan; no asumir que toda una jurisdicción municipal está dentro del círculo. Si solo se conoce la localidad, usar el punto de referencia y marcar ubicación puntual pendiente. Fuera de 30 km pasa a radar regional secundario y no a oportunidad local."
   },
   "identity": {
     "motto": "Historias, personas y territorio",

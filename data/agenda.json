@@ -23,21 +23,25 @@
       "title": "Ohlala Diseña - feria de diseño patagónico",
       "type": "evento / posible cobertura editorial y comercial",
       "due_date": "2026-12-19",
-      "status": "evento anunciado; necesidad audiovisual no confirmada",
+      "status": "evento anunciado; validar programación final y necesidad audiovisual",
       "related_opportunity_id": null,
       "decision_required": "Decidir si conviene una cobertura breve de portfolio o contactar al organizador para consultar necesidades y acreditación.",
       "next_action": "Revisar logística, permiso de filmación, proveedor audiovisual existente y posibilidad real de generar contactos comerciales. Evento: 19 y 20/12, 17 a 22, Centro de Convenciones Domuyo, Neuquén capital.",
-      "source_url": "https://www.ohlaladesigneventos.com/post/ohlala-disena-diciembre-2026-neuquen"
+      "source_url": "https://www.ohlaladesigneventos.com/post/ohlala-disena-diciembre-2026-neuquen",
+      "event_time": "17:00 a 22:00",
+      "location": "Centro de Convenciones Domuyo, Neuquén capital, Neuquén, Argentina"
     },
     {
       "title": "Parador Punto Joven - ciclo de artistas y emprendedores",
       "type": "ciclo cultural / monitoreo de oportunidades",
       "due_date": "2026-12-18",
-      "status": "ciclo en marcha; convocatoria artística abierta según anuncio",
+      "status": "fecha y horario confirmados por fuente oficial; necesidad audiovisual no confirmada",
       "related_opportunity_id": null,
       "decision_required": "Evaluar una pieza documental sobre artistas emergentes y emprendedores; no asumir que existe presupuesto audiovisual.",
-      "next_action": "Verificar continuidad de fechas, requisitos de participación y permiso de registro. La fuente informa continuidad viernes y sábados hasta febrero.",
-      "source_url": "https://www.neuqueninforma.gob.ar/noticias/2026/12/16/268951-cuarteto-cumbia-y-rock-en-una-nueva-fecha-del-parador-punto-joven"
+      "next_action": "Consultar si existe un equipo oficial de registro y si permiten acreditación externa. El valor editorial está en artistas emergentes y emprendedores; no asumir presupuesto.",
+      "source_url": "https://www.neuqueninforma.gob.ar/noticias/2026/12/16/268951-cuarteto-cumbia-y-rock-en-una-nueva-fecha-del-parador-punto-joven",
+      "event_time": "18:00 a 22:00",
+      "location": "Paseo de la Costa, Neuquén capital, Neuquén, Argentina"
     }
   ],
   "fields": [

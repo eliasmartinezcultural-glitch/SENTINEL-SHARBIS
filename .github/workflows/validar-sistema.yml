@@ -16,22 +16,23 @@ jobs:
     steps:
       - name: Descargar repositorio
         uses: actions/checkout@v4
-      - name: Validar JSON
+      - name: Validar todos los JSON
         run: |
           python - <<'PY'
           import json
           from pathlib import Path
-          for path in Path("data").glob("*.json"):
+          files = sorted(Path("data").glob("*.json"))
+          if not files:
+              raise SystemExit("No hay registros JSON")
+          for path in files:
               with path.open(encoding="utf-8") as f:
                   json.load(f)
               print(f"OK: {path}")
           PY
-      - name: Verificar archivos esenciales
+      - name: Validar sintaxis Python
+        run: python -m py_compile tools/check_sources.py
+      - name: Verificar estructura
         run: |
-          test -f README.md
-          test -f docs/mandato.md
-          test -f docs/organigrama.md
-          test -f docs/metodologia-oportunidades.md
-          test -f index.html
-          test -f assets/app.js
-          test -f assets/styles.css
+          for file in README.md docs/mandato.md docs/organigrama.md docs/metodologia-oportunidades.md docs/operacion-y-seguridad.md index.html assets/app.js assets/styles.css tools/check_sources.py; do
+            test -f "$file" || { echo "Falta $file"; exit 1; }
+          done

@@ -12,7 +12,7 @@ La portada tiene accesos directos para clientes, oportunidades, decisiones y cat
 El módulo **Pulso local** amplía las fuentes más allá de estadísticas e informes:
 - Mercado Libre API: referencias de precios publicados y oferta de equipamiento/servicios.
 - Google News RSS: noticias y páginas indexadas por búsquedas territoriales ampliadas a eventos, necesidades, servicios, comercio y temas documentales.
-- Fuentes municipales de San Patricio del Chañar, Añelo, Centenario y Neuquén; Cultura provincial, NeuquénTur y ENCINE.
+- Fuentes municipales de San Patricio del Chañar, Campo Grande, Contralmirante Cordero y Barda del Medio; Museo Histórico del Riego y organismos provinciales cuando una convocatoria vigente alcance al territorio. Añelo, Centenario y Neuquén capital quedan fuera del radar local de 30 km.
 - Motor de decisión: recomendación explícita de inversión, señales de eventos, necesidades comerciales e historias posibles. Si faltan muestras comparables o demanda pagadora, recomienda no invertir todavía.
 - Facebook, Instagram y Marketplace: incorporación de publicaciones públicas mediante enlaces aportados y revisión.
 - Señales de comercios, eventos, emprendimientos, servicios, necesidades y cambios territoriales.

@@ -32,7 +32,7 @@ Criterios de inversión y oportunidades: docs/criterios-decision-inversion-event
 Documentación central: docs/mandato.md, docs/catalogo-servicios.md, docs/mapa-mercado-y-oportunidades.md, docs/manual-operativo-simple.md, docs/inteligencia-local-y-mercado.md, docs/oportunidad-bodega-malma.md, docs/registro-profesional-encine.md y docs/politica-inversion-calculadora.md y docs/paquetes-comerciales-ocarina.md.
 
 ## Automatizaciones y límites
-Validación de JSON, Python y JavaScript, publicación con GitHub Pages, monitor técnico de fuentes y radar diario de mercado. La API de Mercado Libre puede requerir token; si es necesario, guardar MELI_ACCESS_TOKEN como secreto del repositorio. Nunca guardar tokens en archivos. Los ocho roles son funciones documentadas, no agentes autónomos con IA conectada. Ninguna propuesta, contrato, gasto, pago o publicación se ejecuta sin autorización del fundador.
+Validación de JSON, Python y JavaScript, publicación con GitHub Pages, monitor técnico de fuentes y radar diario de mercado. Mercado Libre devolvió HTTP 403 en la prueba inicial. Un access token es temporal (aprox. 6 horas); guardar un token fijo como secreto no resuelve el barrido diario. La automatización estable requiere OAuth y renovación segura del refresh token rotativo. Nunca compartir tokens en el chat ni guardarlos en archivos. Los ocho roles son funciones documentadas, no agentes autónomos con IA conectada. Ninguna propuesta, contrato, gasto, pago o publicación se ejecuta sin autorización del fundador.
 
 
 ## Decisión de inversión y prospección

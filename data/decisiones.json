@@ -1,4 +1,15 @@
 {
   "schema_version": "1.0.0",
-  "decisions": []
+  "decisions": [
+    {
+      "id": "hold-equipment-until-demand",
+      "title": "Mantener en pausa nuevas compras de equipamiento audiovisual",
+      "date": "2026-12-17",
+      "status": "recomendación vigente; requiere aprobación del fundador",
+      "recommendation": "No invertir todavía. Priorizar validación comercial, alquiler/tercerización y uso del equipo existente.",
+      "rationale": "El barrido de Mercado Libre no obtuvo datos válidos (HTTP 403). No hay órdenes de trabajo ni demanda pagadora documentada que justifique una compra adicional.",
+      "review_trigger": "Revisar cuando haya al menos dos trabajos confirmados que requieran el equipo, tres cotizaciones comparables, margen neto por trabajo y caja suficiente para conservar tres meses de gastos operativos.",
+      "authority": "La decisión final corresponde al fundador."
+    }
+  ]
 }

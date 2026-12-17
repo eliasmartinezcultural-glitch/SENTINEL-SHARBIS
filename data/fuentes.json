@@ -221,6 +221,26 @@
       "frequency": "según publicación",
       "trust": "fuente oficial; portal institucional",
       "note": "Fuente incorporada al radar. Confirmar la fecha y el contenido en la publicación original antes de actuar."
+    },
+    {
+      "id": "turismo-neuquen-agenda",
+      "name": "Turismo Neuquén - Próximos eventos",
+      "category": "agenda oficial de fiestas y eventos",
+      "url": "https://turismo.neuquen.gob.ar/",
+      "territory": "Neuquén provincial",
+      "frequency": "agenda dinámica",
+      "trust": "fuente oficial provincial",
+      "note": "La portada publica próximos eventos; verificar fecha, localidad y organizador."
+    },
+    {
+      "id": "ohlala-organizador",
+      "name": "Ohlala Diseña - sitio del organizador",
+      "category": "ferias de diseño y economía creativa",
+      "url": "https://www.ohlaladesigneventos.com/",
+      "territory": "Neuquén y Patagonia",
+      "frequency": "por edición",
+      "trust": "fuente del organizador",
+      "note": "Fuente primaria para fechas, participantes y programación de cada edición."
     }
   ]
 }

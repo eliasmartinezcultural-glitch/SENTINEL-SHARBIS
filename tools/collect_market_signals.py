@@ -24,6 +24,26 @@ def num(v):
     except (ValueError,TypeError):
         return None
 
+
+def territory_reference(title):
+    points=CFG.get("territory",{}).get("locality_reference_points",[])
+    low=(title or "").casefold()
+    for point in points:
+        name=point.get("name","")
+        if name and name.casefold() in low:
+            distance=point.get("approx_distance_from_center_km")
+            inside=isinstance(distance,(int,float)) and distance <= CFG.get("territory",{}).get("radius_km",30)
+            return {
+                "territory_hint":name,
+                "territory_distance_km":distance,
+                "territory_status":"localidad_referencial_dentro_radio_ubicacion_puntual_pendiente" if inside else "fuera_o_sin_distancia_verificada"
+            }
+    return {
+        "territory_hint":"territorio pendiente de verificación",
+        "territory_distance_km":None,
+        "territory_status":"ubicacion_no_verificada"
+    }
+
 def mercado():
     c=CFG["mercadolibre"]
     out={"source":"Mercado Libre API","observed_at":NOW.isoformat(),"status":"ok","queries":[],"limitations":["Precio publicado, no transacción.","Búsqueda textual no prueba ubicación local.","Comparar solo productos equivalentes y misma condición."]}
@@ -87,7 +107,8 @@ def noticias():
                 if any(t in low for t in story_terms): categories.append("historia")
                 if any(t in low for t in buyer_terms): categories.append("comercial")
                 s=n.find("source")
-                out["items"].append({"query":q,"title":title,"url":n.findtext("link"),"published":published,"publisher":s.text if s is not None else None,"categories":categories or ["revisar"],"status":"indicio_no_verificado","territory_hint":next((t for t in ["San Patricio del Chañar","Campo Grande","Barda del Medio","Contralmirante Cordero"] if t.casefold() in low),"territorio pendiente de verificación"),"territory_status":"localidad_mencionada_no_verificada" if any(t.casefold() in low for t in ["San Patricio del Chañar","Campo Grande","Barda del Medio","Contralmirante Cordero"]) else "ubicacion_no_verificada","territory_status":"localidad_mencionada_no_verificada" if any(t.casefold() in low for t in ["San Patricio del Chañar","Campo Grande","Barda del Medio","Contralmirante Cordero"]) else "ubicacion_no_verificada"})
+                territory=territory_reference(title)
+                out["items"].append({"query":q,"title":title,"url":n.findtext("link"),"published":published,"publisher":s.text if s is not None else None,"categories":categories or ["revisar"],"status":"indicio_no_verificado",**territory})
         except Exception as e:
             out.setdefault("errors",[]).append({"query":q,"error":type(e).__name__})
         time.sleep(.35)

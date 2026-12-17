@@ -1,0 +1,161 @@
+{
+  "schema_version": "1.0.0",
+  "sectors": [
+    {
+      "id": "cultura",
+      "name": "Cultura y patrimonio",
+      "priority": "identidad",
+      "topics": [
+        "fiestas",
+        "artistas",
+        "música",
+        "danza",
+        "artesanías",
+        "memoria oral",
+        "centros culturales",
+        "bibliotecas"
+      ],
+      "formats": [
+        "entrevista",
+        "crónica audiovisual",
+        "minidocumental",
+        "cobertura"
+      ]
+    },
+    {
+      "id": "turismo",
+      "name": "Turismo y gastronomía",
+      "priority": "identidad_y_comercial",
+      "topics": [
+        "bodegas",
+        "viñedos",
+        "gastronomía",
+        "alojamientos",
+        "experiencias",
+        "paisaje",
+        "río",
+        "turismo activo"
+      ],
+      "formats": [
+        "video experiencia",
+        "fotografía",
+        "guía audiovisual",
+        "serie"
+      ]
+    },
+    {
+      "id": "social",
+      "name": "Vida social y comunitaria",
+      "priority": "campo_abierto",
+      "topics": [
+        "clubes",
+        "escuelas",
+        "asociaciones",
+        "proyectos comunitarios",
+        "encuentros",
+        "iniciativas solidarias"
+      ],
+      "formats": [
+        "registro",
+        "testimonio",
+        "documentación de impacto"
+      ]
+    },
+    {
+      "id": "rural",
+      "name": "Producción rural y agroindustria",
+      "priority": "campo_abierto_y_comercial",
+      "topics": [
+        "chacras",
+        "fruta",
+        "cosecha",
+        "bodegas",
+        "procesos",
+        "oficios",
+        "trabajadores",
+        "productos regionales"
+      ],
+      "formats": [
+        "perfil productivo",
+        "video de proceso",
+        "fotografía",
+        "documental"
+      ]
+    },
+    {
+      "id": "deporte",
+      "name": "Deportes y recreación",
+      "priority": "campo_abierto",
+      "topics": [
+        "clubes",
+        "competencias",
+        "deportistas",
+        "escuelas deportivas",
+        "actividades al aire libre"
+      ],
+      "formats": [
+        "cobertura",
+        "perfil",
+        "resumen audiovisual"
+      ]
+    },
+    {
+      "id": "economia_local",
+      "name": "Comercio y emprendimientos",
+      "priority": "comercial",
+      "topics": [
+        "comercios",
+        "servicios",
+        "emprendimientos",
+        "gastronomía",
+        "innovación"
+      ],
+      "formats": [
+        "video institucional",
+        "contenido mensual",
+        "fotografía de producto"
+      ]
+    },
+    {
+      "id": "educacion_ciencia",
+      "name": "Educación, ciencia y tecnología",
+      "priority": "campo_abierto",
+      "topics": [
+        "escuelas",
+        "proyectos educativos",
+        "investigación",
+        "innovación",
+        "alfabetización digital"
+      ],
+      "formats": [
+        "video educativo",
+        "registro",
+        "entrevista",
+        "documental"
+      ]
+    },
+    {
+      "id": "ambiente",
+      "name": "Naturaleza y ambiente",
+      "priority": "identidad",
+      "topics": [
+        "río",
+        "paisaje",
+        "biodiversidad",
+        "agua",
+        "espacios naturales",
+        "cuidado ambiental"
+      ],
+      "formats": [
+        "documental",
+        "fotografía",
+        "serie de divulgación"
+      ]
+    }
+  ],
+  "editorial_exclusions": [
+    "política partidaria",
+    "policiales"
+  ],
+  "consent_rule": "Verificar hechos, respetar privacidad y obtener consentimiento de imagen y voz, especialmente con menores y personas en situación de vulnerabilidad."
+}

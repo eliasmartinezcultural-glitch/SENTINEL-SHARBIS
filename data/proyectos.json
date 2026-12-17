@@ -1,0 +1,16 @@
+{
+  "schema_version": "1.0.0",
+  "last_reviewed": null,
+  "projects": [],
+  "fields": [
+    "name",
+    "objective",
+    "beneficiary_or_client",
+    "funding_or_revenue_model",
+    "budget_ars",
+    "status",
+    "milestones",
+    "risks",
+    "next_decision"
+  ]
+}

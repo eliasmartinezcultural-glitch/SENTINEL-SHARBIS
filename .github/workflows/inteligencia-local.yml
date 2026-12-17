@@ -1,0 +1,39 @@
+name: Inteligencia local de mercado
+on:
+  schedule:
+    - cron: "35 10 * * *"
+  workflow_dispatch:
+permissions:
+  contents: write
+  pull-requests: write
+concurrency:
+  group: inteligencia-local
+  cancel-in-progress: false
+jobs:
+  collect:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Descargar repositorio
+        uses: actions/checkout@v4
+      - name: Recolectar señales y precios
+        env:
+          MELI_ACCESS_TOKEN: ${{ secrets.MELI_ACCESS_TOKEN }}
+        run: python tools/collect_market_signals.py
+      - name: Guardar informe como artefacto
+        uses: actions/upload-artifact@v4
+        with:
+          name: ocarina-inteligencia-local
+          path: |
+            data/mercado-observado.json
+            market-summary.md
+          retention-days: 30
+      - name: Proponer actualización para revisión
+        uses: peter-evans/create-pull-request@v7
+        with:
+          token: ${{ secrets.GITHUB_TOKEN }}
+          commit-message: "Actualizar informe de inteligencia local"
+          branch: bot/inteligencia-local
+          delete-branch: true
+          title: "Informe de inteligencia local"
+          body: "Informe automático. Revisar fuentes, ubicación y calidad antes de fusionar. Los precios publicados no son ventas."
+          add-paths: data/mercado-observado.json

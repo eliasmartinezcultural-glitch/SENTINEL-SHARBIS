@@ -118,6 +118,46 @@
       "Neuquén capital"
     ],
     "boundary_rule": "No incluir localidades externas al radio como mercado local. Si la ubicación exacta de una señal no se puede comprobar, clasificarla como territorio pendiente de verificación y no como oportunidad local confirmada.",
-    "distance_rule": "Validar distancia geográfica desde el centro con coordenadas verificadas; no usar distancia por ruta como sustituto del radio. Las localidades expresamente incluidas deben contrastarse con coordenadas antes de etiquetarlas como dentro del radio."
+    "distance_rule": "Validar distancia geográfica desde el centro con coordenadas verificadas; no usar distancia por ruta como sustituto del radio. Las localidades expresamente incluidas deben contrastarse con coordenadas antes de etiquetarlas como dentro del radio.",
+    "center_coordinates": {
+      "latitude": -38.6259541,
+      "longitude": -68.2999389,
+      "source": "Coordenadas publicadas para San Patricio del Chañar; referencia cartográfica consultada el 17/12/2026."
+    },
+    "locality_reference_points": [
+      {
+        "name": "San Patricio del Chañar",
+        "province": "Neuquén",
+        "latitude": -38.6259541,
+        "longitude": -68.2999389,
+        "approx_distance_from_center_km": 0,
+        "source": "https://es.wikipedia.org/wiki/San_Patricio_del_Chañar"
+      },
+      {
+        "name": "Campo Grande (referencia: Municipalidad)",
+        "province": "Río Negro",
+        "latitude": -38.68003,
+        "longitude": -68.21732,
+        "approx_distance_from_center_km": 8.3,
+        "source": "https://mapcarta.com/W845568633"
+      },
+      {
+        "name": "Barda del Medio",
+        "province": "Río Negro",
+        "latitude": -38.724663336,
+        "longitude": -68.158056091,
+        "approx_distance_from_center_km": 15,
+        "source": "https://snop-ppo.obraspublicas.gob.ar/localities/details/4ee49086-4c11-40b3-8586-01cf452ebf01"
+      },
+      {
+        "name": "Contralmirante Cordero (referencia municipal)",
+        "province": "Río Negro",
+        "latitude": -38.75878,
+        "longitude": -68.10041,
+        "approx_distance_from_center_km": 20.8,
+        "source": "https://mapcarta.com/N9061390949"
+      }
+    ],
+    "centroid_note": "Distancias aproximadas en línea recta entre coordenadas de referencia, no distancias por ruta ni límites completos de ejidos municipales. Para señales puntuales se debe validar la ubicación del establecimiento/evento y no asumir que toda una jurisdicción queda dentro del círculo."
   }
 }

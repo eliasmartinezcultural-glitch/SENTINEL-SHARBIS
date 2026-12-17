@@ -16,7 +16,39 @@
       "url": null,
       "scope": "avisos, ofertas, necesidades, eventos y movimientos comerciales",
       "status": "pendiente de carga mediante formulario"
+    },
+    {
+      "id": "ocarina-instagram",
+      "name": "Ocarina Producciones",
+      "platform": "Instagram",
+      "url": "https://www.instagram.com/ocarina_producciones.spch/",
+      "scope": "perfil oficial de la productora; identidad, trabajos, publicaciones y portfolio",
+      "status": "enlace aportado por el titular; revisar publicaciones públicas e historial"
+    },
+    {
+      "id": "ocarina-facebook",
+      "name": "Ocarina Producciones",
+      "platform": "Facebook",
+      "url": "https://www.facebook.com/61572235945053",
+      "scope": "página pública de la productora; publicaciones, videos, álbumes y menciones",
+      "status": "ID de página aportado por el titular; confirmar que el perfil resuelve a la página oficial"
+    },
+    {
+      "id": "ocarina-youtube",
+      "name": "A Chañarense Suelto",
+      "platform": "YouTube",
+      "url": "https://www.youtube.com/@EliasM-creator",
+      "scope": "canal relacionado para rastrear piezas audiovisuales y trabajos atribuibles a Ocarina",
+      "status": "canal aportado por el titular; asociación exacta con Ocarina pendiente de clasificar"
+    },
+    {
+      "id": "linkedin-elias",
+      "name": "Perfil profesional de Elías Martínez",
+      "platform": "LinkedIn",
+      "url": "https://ar.linkedin.com/in/elias-martinez-532a9a320",
+      "scope": "presencia profesional pública y servicios declarados",
+      "status": "resultado público indexado; verificar titularidad y vigencia antes de usar como fuente oficial"
     }
   ],
-  "note": "Priorizar páginas de comercios, instituciones, clubes, eventos y emprendimientos; no registrar grupos privados ni perfiles personales."
+  "note": "Priorizar páginas de comercios, instituciones, clubes, eventos y emprendimientos; no registrar grupos privados ni perfiles personales. Los perfiles de Ocarina aportados por el titular son fuentes prioritarias para reconstruir su portfolio. No atribuir automáticamente al sello Ocarina todo contenido del canal personal ni contenido de terceros."
 }

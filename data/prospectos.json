@@ -1,7 +1,25 @@
 {
   "schema_version": "1.0.0",
   "last_reviewed": null,
-  "prospects": [],
+  "prospects": [
+    {
+      "organization": "Bodega Malma",
+      "sector": "vitivinicultura, enoturismo, gastronomía y eventos",
+      "territory": "San Patricio del Chañar, Neuquén",
+      "potential_need": "Contenido audiovisual de experiencias enoturísticas, viñedos, gastronomía, visitas y eventos. Hipótesis comercial: no hay evidencia de necesidad ni presupuesto de contratación.",
+      "public_contact_source": "https://mapadesabores.yvera.tur.ar/neuquen/bodegas/711",
+      "public_contact": "eventos@bodegamalma.com",
+      "official_website": "https://www.bodegamalma.com/es/",
+      "relationship_stage": "prospecto investigado; sin contacto realizado",
+      "next_action": "Consultar por correo si requieren cobertura del Sunset del 19/12 o contenido institucional posterior; preguntar por proveedor actual, necesidad, alcance, calendario y presupuesto.",
+      "owner_role": "Desarrollo Comercial",
+      "last_verified": "2026-12-17",
+      "evidence": "La bodega realiza un evento anunciado para el 19/12 y ofrece visitas, gastronomía y experiencias enoturísticas. El correo de eventos figura en el mapa oficial de bodegas de Yvera. La demanda audiovisual no está confirmada.",
+      "buying_signal": "evento público y oferta turística activa; sin solicitud pública de proveedor audiovisual",
+      "budget_confirmed": false,
+      "do_not_contact_automatically": true
+    }
+  ],
   "fields": [
     "organization",
     "sector",
